@@ -5,6 +5,8 @@
   --r:14px;--sh:0 12px 32px -14px rgba(5,46,34,.22);
 }
 *{margin:0;padding:0;box-sizing:border-box}
+/* atribut hidden harus selalu menang atas display dari class */
+[hidden]{display:none !important}
 body{font-family:'DM Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
 h1,h2,h3,b{font-family:'Manrope',sans-serif}
 button{font-family:inherit;cursor:pointer}
