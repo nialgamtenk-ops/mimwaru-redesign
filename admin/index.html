@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Konten — MI Muhammadiyah Waru</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" type="image/webp" href="../images/logo.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOGIN ================= -->
+<div class="login-wrap" id="loginWrap">
+  <div class="login-card">
+    <img src="../images/logo.webp" alt="Logo" class="login-logo">
+    <h1>Dashboard Konten</h1>
+    <p class="login-sub">MI Muhammadiyah Waru &middot; kelola seluruh isi website</p>
+    <label for="tokenInput">GitHub Personal Access Token</label>
+    <input type="password" id="tokenInput" placeholder="ghp_..." autocomplete="off">
+    <label for="repoInput" class="mt">Repository (owner/repo)</label>
+    <input type="text" id="repoInput" autocomplete="off">
+    <button class="btn-primary" id="loginBtn">Masuk</button>
+    <p class="login-note" id="loginNote"></p>
+    <details class="login-help">
+      <summary>Bagaimana cara mendapatkan token?</summary>
+      <ol>
+        <li>Buka <b>github.com/settings/tokens</b> &rarr; <i>Generate new token (classic)</i>.</li>
+        <li>Centang scope <code>repo</code> saja.</li>
+        <li>Salin token (diawali <code>ghp_</code>) dan tempel di atas.</li>
+      </ol>
+      <p>Token hanya disimpan di browser ini (localStorage) dan hanya dipakai untuk mengirim perubahan ke repository Anda.</p>
+    </details>
+  </div>
+</div>
+
+<!-- ================= APP ================= -->
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <div class="side-brand">
+      <img src="../images/logo-putih.webp" alt="">
+      <div><b>MI Muhammadiyah Waru</b><small>Dashboard Konten</small></div>
+    </div>
+    <nav id="nav"></nav>
+    <div class="side-foot">
+      <a href="../index.html" target="_blank" class="side-link">&#8599; Lihat website</a>
+      <button id="logoutBtn" class="side-link danger">Keluar</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div>
+        <h2 id="pageTitle">Memuat…</h2>
+        <p id="pageDesc"></p>
+      </div>
+      <div class="top-actions">
+        <span class="dirty-pill" id="dirtyPill" hidden>Ada perubahan belum diterbitkan</span>
+        <button class="btn-ghost" id="discardBtn" hidden>Batalkan</button>
+        <button class="btn-primary" id="publishBtn">Simpan &amp; Terbitkan</button>
+      </div>
+    </header>
+    <section class="content" id="content"></section>
+  </main>
+</div>
+
+<!-- ================= MODAL ================= -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-card">
+    <header><h3 id="modalTitle"></h3><button class="modal-x" id="modalClose">&times;</button></header>
+    <div class="modal-body" id="modalBody"></div>
+    <footer>
+      <button class="btn-ghost" id="modalCancel">Batal</button>
+      <button class="btn-primary" id="modalSave">Simpan</button>
+    </footer>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

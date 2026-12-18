@@ -1,0 +1,565 @@
+{
+  "site": {
+    "nama": "MI Muhammadiyah Waru",
+    "tagline": "Madrasah Ibtidaiyah",
+    "deskripsi": "Website resmi MI Muhammadiyah Waru, Baki, Sukoharjo — membentuk generasi Qur'ani, cerdas, dan berakhlak mulia.",
+    "domain": "www.mimwaru.sch.id",
+    "npsn": "30104429",
+    "tahun": "2026"
+  },
+  "kontak": {
+    "alamat_singkat": "Jl. Waru-Gentan, Dusun III, Waru, Kec. Baki, Sukoharjo",
+    "alamat_lengkap": "Jl. Waru-Gentan, Dusun III, Waru, Kec. Baki, Kabupaten Sukoharjo, Jawa Tengah 57556",
+    "email": "info@mimwaru.sch.id",
+    "jam_kerja": "Senin–Jumat: 07.00–15.00 WIB"
+  },
+  "hero": {
+    "badge": "Selamat Datang di Website Resmi Kami",
+    "judul": "Membentuk Generasi <em>Qur'ani</em>, Cerdas, dan Berakhlak Mulia",
+    "lead": "MI Muhammadiyah Waru menghadirkan pendidikan Islam berkualitas dengan Kurikulum Merdeka, pembiasaan ibadah, dan lingkungan belajar yang aman serta menyenangkan bagi putra-putri Anda.",
+    "mini_kiri": "Pendidikan dasar Islam di Baki, Sukoharjo",
+    "mini_kanan": "Tumbuh bersama sejak dini",
+    "caption": "Suasana belajar di MI Muhammadiyah Waru",
+    "slides": [
+      "images/slider-1.webp",
+      "images/slider-2.webp",
+      "images/slider-3.webp"
+    ],
+    "chip1_judul": "Tahfidz Qur'an",
+    "chip1_sub": "Program Unggulan",
+    "chip2_judul": "Juara Umum",
+    "chip2_sub": "Ceria Pandu Athfal 2026"
+  },
+  "nilai": [
+    {
+      "index": "01 / LANDASAN",
+      "num": "Iman.",
+      "desc": "Pembiasaan ibadah dan akhlak mulia."
+    },
+    {
+      "index": "02 / PEMBELAJARAN",
+      "num": "Ilmu.",
+      "desc": "Rasa ingin tahu yang terus tumbuh."
+    },
+    {
+      "index": "03 / KARAKTER",
+      "num": "Aksi.",
+      "desc": "Belajar, berkarya, dan peduli sesama."
+    }
+  ],
+  "sambutan": {
+    "foto": "images/kepala-sekolah.webp",
+    "nama": "Hj. Khusnul",
+    "jabatan": "Kepala Madrasah",
+    "quote": "\"Salam damai dan sejahtera bagi kita semua. Puji syukur kami panjatkan ke hadirat Allah SWT atas karunia dan berkah yang tiada putus telah dilimpahkan-Nya.\"",
+    "paragraf": [
+      "Saya sebagai pimpinan sekolah menyambut baik dan gembira atas prakarsa segenap guru dan karyawan MI Muhammadiyah Waru dalam menyediakan website sekolah sebagai sarana informasi publik untuk meningkatkan pelayanan kepada masyarakat dalam bidang pendidikan, khususnya bagi keluarga besar MI Muhammadiyah Waru.",
+      "Semoga dengan tersedianya website ini, masyarakat akan lebih mudah mengakses informasi dan mendapatkan pelayanan yang lebih cepat, mudah, valid, dan akuntabel. Selain itu, diharapkan website ini mampu meningkatkan kreativitas dan semangat berkarya bagi segenap guru dan karyawan MI Muhammadiyah Waru.",
+      "Saya menyampaikan ucapan terima kasih kepada semua pihak yang telah membantu tersedianya website sekolah ini. Kritik dan saran yang konstruktif sangat kami harapkan demi perbaikan dan peningkatan kualitas serta kemanfaatannya yang lebih luas."
+    ],
+    "ttd_nama": "Khusnul",
+    "ttd_jabatan": "Kepala MI Muhammadiyah Waru"
+  },
+  "visi_misi": {
+    "head_kicker": "Visi & Misi",
+    "head_judul": "Arah dan Tujuan Madrasah Kami",
+    "head_teks": "Visi dan misi yang menjadi pedoman dalam setiap langkah pendidikan di MI Muhammadiyah Waru.",
+    "visi": "\"Menjadikan sekolah yang unggul dengan lulusan yang berprestasi, disiplin, berkarakter baik, inovatif, kreatif, dan siap berkarier.\"",
+    "misi": [
+      "Mewujudkan lingkungan pendidikan yang Islami dan berakhlak mulia.",
+      "Mewujudkan budaya disiplin sekolah.",
+      "Menumbuhkan semangat keunggulan dan kompetitif yang kreatif dan inovatif bagi seluruh warga sekolah.",
+      "Mewujudkan kegiatan pendidikan yang bermutu dan inovatif dengan berbasis proyek (Project Based Learning) dan/atau berbasis permasalahan terkini (Problem Based Learning).",
+      "Mewujudkan manajemen yang transparan, akuntabel, efektif, dan partisipatif.",
+      "Menyiapkan lulusan yang siap berkarier."
+    ]
+  },
+  "profil": {
+    "intro": "MI Muhammadiyah Waru adalah madrasah ibtidaiyah Muhammadiyah yang berlokasi di Waru, Kecamatan Baki, Kabupaten Sukoharjo, Jawa Tengah — berkomitmen mencetak generasi Qur'ani, cerdas, dan berakhlak mulia.",
+    "points": [
+      {
+        "icon": "cap",
+        "judul": "Jenjang Madrasah Ibtidaiyah (MI)",
+        "desc": "Pendidikan dasar Islam berbasis nilai-nilai Muhammadiyah"
+      },
+      {
+        "icon": "clock",
+        "judul": "Waktu Penyelenggaraan Penuh",
+        "desc": "Pembelajaran 5 hari dalam sepekan, sehari penuh"
+      },
+      {
+        "icon": "pin",
+        "judul": "Lokasi Strategis di Baki, Sukoharjo",
+        "desc": "Mudah dijangkau dari Waru-Gentan dan sekitarnya"
+      }
+    ],
+    "tabel": [
+      [
+        "Nama Sekolah",
+        "MI Muhammadiyah Waru"
+      ],
+      [
+        "NPSN",
+        "30104429"
+      ],
+      [
+        "Alamat",
+        "Jl. Waru-Gentan, Dusun III, Waru"
+      ],
+      [
+        "Kecamatan",
+        "Baki"
+      ],
+      [
+        "Kabupaten / Kota",
+        "Sukoharjo"
+      ],
+      [
+        "Provinsi",
+        "Jawa Tengah"
+      ],
+      [
+        "Kode Pos",
+        "57556"
+      ],
+      [
+        "Email",
+        "info@mimwaru.sch.id"
+      ],
+      [
+        "Website",
+        "www.mimwaru.sch.id"
+      ]
+    ]
+  },
+  "program": {
+    "head_kicker": "Program Unggulan",
+    "head_judul": "Belajar dengan Iman, Ilmu, dan Akhlak",
+    "head_teks": "Kurikulum Merdeka dipadukan dengan nilai-nilai Islam Muhammadiyah untuk mencetak lulusan yang cerdas, mandiri, dan berkarakter.",
+    "items": [
+      {
+        "icon": "book",
+        "judul": "Tahfidz & Tadarus Al-Qur'an",
+        "desc": "Pembiasaan tadarus Al-Qur'an setiap hari Jumat dan program tahfidz bertahap untuk menanamkan cinta Al-Qur'an sejak dini."
+      },
+      {
+        "icon": "cap",
+        "judul": "Kurikulum Merdeka",
+        "desc": "Pembelajaran berbasis proyek (PBL) dan permasalahan terkini yang interaktif, sesuai dengan metode Kurikulum Merdeka."
+      },
+      {
+        "icon": "clock",
+        "judul": "Pembiasaan Ibadah",
+        "desc": "Shalat berjamaah, doa harian, dan adab Islami yang dibiasakan setiap hari di lingkungan madrasah."
+      },
+      {
+        "icon": "users",
+        "judul": "Hizbul Wathan & Ekstrakurikuler",
+        "desc": "Kepanduan Hizbul Wathan, seni, olahraga, dan kegiatan kepemimpinan — terbukti meraih Juara Umum Ceria Pandu Athfal 2026."
+      }
+    ]
+  },
+  "berita": [
+    {
+      "slug": "berita-ceria-pandu-athfal-2026.html",
+      "judul": "CERIA PANDU ATHFAL 2026",
+      "tanggal": "02 Sep 2026",
+      "tanggal_panjang": "02 September 2026",
+      "penulis": "Admin",
+      "dibaca": 78,
+      "tag": "Prestasi",
+      "gambar": "images/berita-cpa.webp",
+      "caption": "Ceria Pandu Athfal (CPA) 2026 — Lapangan Tepisari, Polokarto, Sukoharjo",
+      "ringkasan": "Kwarcab Gerakan Kepanduan Hizbul Wathan Baki meraih Juara Umum Ceria Pandu Athfal 2026 setelah mengumpulkan poin tertinggi di Lapangan Tepisari, Polokarto, Sukoharjo.",
+      "isi": "<p>Kwartir Cabang (Kwarcab) Gerakan Kepanduan Hizbul Wathan (HW) Baki berhasil meraih Juara Umum Ceria Pandu Athfal (CPA) 2026 setelah mengumpulkan poin tertinggi dalam berbagai cabang perlombaan di Lapangan Tepisari, Kecamatan Polokarto, Sukoharjo, Sabtu (29/8/2026).</p>\n<p>Prestasi tersebut menjadi hasil dari kerja keras, disiplin, dan kekompakan para pandu cilik Muhammadiyah. Kwarcab HW Baki bahkan mendominasi sejumlah cabang utama dalam kompetisi yang diikuti ratusan pandu Athfal dari berbagai Kwarcab di bawah Kwarda HW Sukoharjo.</p>\n<h3>Dominasi Kwarcab HW Baki</h3>\n<p>Sejak pagi, Lapangan Tepisari dipenuhi keceriaan dan semangat para peserta. Mereka mengikuti berbagai perlombaan yang menguji ketangkasan, kecerdasan, kreativitas, serta kemampuan bekerja sama dalam tim.</p>\n<p>Beberapa cabang yang diperlombakan antara lain K3 Tenda, pionering pembuatan dragbar, Lomba Keterampilan Baris-Berbaris (LKBB), Lomba Cerdas Cermat (LCC), dan hasta karya.</p>\n<p>Kwarcab HW Baki berhasil meraih Juara 1 LCC serta Juara 1 K3 Tenda untuk kuntum putra dan putri. Selain itu, Baki meraih Juara 3 dalam lomba pionering untuk kuntum putri.</p>\n<p>Akumulasi poin dari berbagai cabang tersebut mengantarkan Kwarcab HW Baki sebagai peraih poin tertinggi sekaligus memastikan piala Juara Umum Ceria Pandu Athfal 2026 dibawa pulang ke Baki.</p>\n<p>Ketua Kontingen Kwarcab HW Baki, Ramanda Fajar Efrilianto, menyebut capaian tersebut merupakan hasil kerja bersama. Menurutnya, prestasi itu tidak hanya lahir dari latihan peserta, tetapi juga dukungan para pembimbing, pelatih, dan masyarakat Muhammadiyah di Baki.</p>\n<blockquote>“Prestasi ini adalah buah dari latihan keras anak-anak, dukungan luar biasa dari para ramanda, bunda, pelatih, serta doa dari seluruh warga Muhammadiyah di Baki,” ujarnya.</blockquote>\n<p>Fajar berharap keberhasilan tersebut semakin memotivasi para pandu cilik untuk terus belajar dan berprestasi melalui Kepanduan Hizbul Wathan.</p>\n<h3>Latihan Dua Pekan Berbuah Prestasi</h3>\n<p>Sementara itu, Bunda Wulan, salah satu pembimbing utama kontingen, mengungkapkan bahwa peserta menjalani persiapan intensif selama dua minggu sebelum mengikuti perlombaan.</p>\n<blockquote>“Prestasi sebagai Juara Umum ini merupakan buah dari kerja keras, disiplin, dan latihan intensif anak-anak selama 2 minggu,” ujarnya.</blockquote>\n<p>Ia menilai para peserta mampu menunjukkan semangat juang dan kekompakan saat menghadapi persaingan di Lapangan Tepisari. Karena itu, capaian Juara Umum menjadi pengalaman penting bagi proses pembinaan mereka.</p>\n<p>Namun, perjalanan menuju podium tidak selalu berjalan mulus. Annaya dan Azwaja, pimpinan regu kontingen Baki, mengisahkan perjuangan mereka ketika mengikuti lomba K3 Tenda.</p>\n<h3>Sempat Tertinggal, Berpacu dengan Waktu</h3>\n<p>Menurut keduanya, peserta sempat menghadapi kendala karena perlengkapan lomba belum datang. Pada saat kontingen lain sudah mulai mendirikan gapura dan tenda, mereka justru baru dapat memulai pekerjaan.</p>\n<blockquote>“Kemarin waktu latihan sempat capek dan panas-panasan. Saat lomba K3 Tenda ada sedikit kendala, barang-barang kami belum juga datang,” kata Annaya dan Azwaja.</blockquote>\n<p>Situasi tersebut membuat mereka harus berpacu dengan waktu. Ketika waktu tersisa kurang dari satu jam, keduanya bersama anggota regu tetap bekerja dan mengandalkan kekompakan tim.</p>\n<p>Hasilnya, mereka berhasil menyelesaikan pendirian tenda dengan baik dan meraih Juara 1. Pengalaman tersebut sekaligus menjadi salah satu momen paling berkesan bagi para pandu cilik Kwarcab HW Baki.</p>\n<blockquote>“Senang dan bangga sekali rasanya bisa ikut mengharumkan nama Baki. Sempat tegang waktu pengumuman juara, tetapi Alhamdulillah piala utamanya bisa kami bawa pulang ke Baki,” ungkap mereka.</blockquote>\n<p>Selain berkompetisi, Annaya dan Azwaja juga menikmati kesempatan bertemu dengan pandu HW dari berbagai kecamatan. Bagi mereka, CPA 2026 menjadi pengalaman untuk belajar, menambah teman, dan membangun keberanian.</p>\n<h3>Bukan Sekadar Mengejar Piala</h3>\n<p>Ceria Pandu Athfal 2026 tidak hanya menjadi arena untuk mengejar prestasi. Kegiatan tersebut juga menjadi ruang silaturahmi sekaligus sarana menanamkan karakter disiplin, mandiri, kreatif, dan berakhlak mulia kepada generasi muda Muhammadiyah sejak dini.</p>\n<p>Keberhasilan Kwarcab HW Baki meraih Juara Umum Ceria Pandu Athfal 2026 diharapkan menjadi motivasi untuk terus meningkatkan kualitas pembinaan. Prestasi di Lapangan Tepisari pun menjadi pijakan bagi para pandu cilik Baki untuk terus belajar, bekerja sama, dan berani menghadapi tantangan.</p>"
+    },
+    {
+      "slug": "berita-penanggulangan-bullying.html",
+      "judul": "Penanggulangan Bullying, Begini Caranya",
+      "tanggal": "12 Jan 2023",
+      "tanggal_panjang": "12 Januari 2023",
+      "penulis": "Admin",
+      "dibaca": 99,
+      "tag": "Artikel",
+      "gambar": "",
+      "caption": "",
+      "ringkasan": "Pengertian, jenis, dampak, serta upaya pencegahan perundungan di lingkungan sekolah menurut Direktorat Sekolah Dasar Kemdikbud Ristek.",
+      "isi": "<p>Pemerintah dalam hal ini Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi (Kemdikbud Ristek) terus berupaya melakukan pencegahan bullying atau perundungan di sekolah. Hal tersebut dilakukan lantaran maraknya kasus bullying yang terjadi di lingkungan sekolah. Kasus tersebut tidak hanya melibatkan siswa, tapi juga guru, orang tua, pembina, hingga kepala sekolah.</p>\n<p>Oleh karena itu, pemerintah melalui Direktorat Sekolah Dasar (Ditpsd) Kemdikbud mengajak semua elemen masyarakat untuk mencegah sedini mungkin perundungan di sekolah. Berikut pengertian, jenis, dampak, dan berbagai upaya pencegahan bullying di lingkungan sekolah maupun masyarakat, yang dibagikan Direktorat Sekolah Dasar (Ditpsd) Kemdikbud Ristek.</p>\n<h3>Apa Itu Bullying (Perundungan)?</h3>\n<p>Perundungan atau bullying adalah perilaku tidak menyenangkan secara verbal, fisik, ataupun sosial — baik di dunia nyata maupun dunia maya — yang membuat seseorang merasa tidak nyaman dan tertekan, baik dilakukan oleh perorangan maupun kelompok.</p>\n<h3>Apa Saja yang Termasuk Jenis Bullying?</h3>\n<p>Pertama-tama, untuk mencegah tindakan ini terjadi di sekolah, ketahui dulu tindakan apa saja yang termasuk bullying, antara lain:</p>\n<ul>\n<li><strong>Fisik</strong> berupa memukul, menampar, mendorong, menggigit, menendang, mencubit, mencakar, hingga pelecahan seksual, dan lain-lain.</li>\n<li><strong>Non-fisik</strong> berupa mengancam, mempermalukan, merendahkan, mengganggu, memanggil dengan julukan atau kecacatan fisik, dan lain-lain.</li>\n<li><strong>Cyber</strong> merupakan perundungan melalui media elektronik.</li>\n<li><strong>Verbal.</strong></li>\n<li><strong>Non-verbal langsung.</strong></li>\n<li><strong>Non-verbal tidak langsung.</strong></li>\n</ul>\n<h3>Dampak Bullying Bagi Korban</h3>\n<p>Pemerintah dalam hal ini Kemdikbud Ristek serius dalam pencegahan bullying di dunia pendidikan, karena membawa dampak serius bagi para korbannya. Dampak serius yang dirasakan korban bullying seperti:</p>\n<ul>\n<li>Kesakitan fisik dan psikologis.</li>\n<li>Kepercayaan diri (<em>self-esteem</em>) yang merosot.</li>\n<li>Malu, trauma, merasa sendiri, serba salah.</li>\n<li>Takut ke sekolah.</li>\n</ul>\n<h3>Upaya Pencegahan oleh Satuan Pendidikan</h3>\n<ul>\n<li>Adanya layanan pengaduan kekerasan/media bagi murid untuk melaporkan bullying secara aman dan terjaga kerahasiaannya.</li>\n<li>Bekerja sama dan berkomunikasi aktif antara siswa, orang tua, dan guru.</li>\n<li>Kebijakan anti-bullying yang dibuat bersama dengan siswa.</li>\n<li>Memastikan sarana dan prasarana di satuan pendidikan tidak mendorong anak berperilaku bullying.</li>\n<li>Pendidik dan tenaga kependidikan memberi teladan dengan berperilaku positif dan tanpa kekerasan.</li>\n<li>Memberikan bantuan bagi siswa yang menjadi korban.</li>\n<li>Program anti-bullying di satuan pendidikan yang melibatkan siswa, guru, orang tua, alumni, dan masyarakat/lingkungan sekitar satuan pendidikan.</li>\n</ul>\n<p><strong>Stop bullying!</strong></p>\n<p class=\"src\">Dikutip dari beritamujizat.com — “Pemerintah Terus Berupaya Cegah Bullying di Sekolah, Begini Caranya”.</p>"
+    },
+    {
+      "slug": "berita-ekstrakulikuler-penting.html",
+      "judul": "Mengapa Ekstrakulikuler Itu Penting?",
+      "tanggal": "12 Jan 2023",
+      "tanggal_panjang": "12 Januari 2023",
+      "penulis": "Admin",
+      "dibaca": 102,
+      "tag": "Artikel",
+      "gambar": "",
+      "caption": "",
+      "ringkasan": "Lima manfaat mengikuti kegiatan ekstrakurikuler bagi siswa: tanggung jawab, pengembangan bakat, bersosialisasi, kerja sama, dan disiplin.",
+      "isi": "<p>Kegiatan ekstrakurikuler merupakan kegiatan yang biasa digelar oleh sekolah sebagai wadah untuk menyalurkan minat dan bakat siswa. Pilihan yang ditawarkan pun beragam, mulai dari yang menuntut aktivitas fisik seperti ekstrakurikuler basket atau voli, hingga yang mengasah keterampilan otak seperti ekstrakurikuler bahasa Inggris atau jurnalistik.</p>\n<p>Tapi tahukah kamu, manfaat apa saja yang bisa didapat dari mengikuti kegiatan ekstrakurikuler? Berikut lima manfaatnya:</p>\n<h3>1. Melatih Tanggung Jawab dan Kemandirian</h3>\n<p>Kalau kamu ikut ekskul tertentu di sekolah, secara otomatis kamu akan belajar untuk bertanggung jawab terhadap sesuatu dan menjadi mandiri. Mengapa bisa begitu? Karena pada setiap aktivitas ekskul akan dikelola dan diurus sendiri oleh para siswa, sedangkan guru hanya menjadi pembinanya saja. Sehingga setiap kali ada kegiatan tertentu pada ekskul yang kamu ikuti, maka kamu dan teman-teman sekelas yang akan mengurus semuanya.</p>\n<h3>2. Tempat Mengasah Bakat dan Minat Kamu</h3>\n<p>Manfaat kegiatan ekstrakurikuler di sekolah lainnya yaitu bisa menjadi tempat kamu untuk melatih dan mengembangkan potensi. Kamu bebas memilih ekskul yang sesuai dengan bakat dan minat kamu sendiri. Misalnya kamu suka petualangan maka bisa ikut ekskul pecinta alam atau pramuka. Kalau kamu suka menggambar atau musik, silakan ikut ekskul kesenian.</p>\n<h3>3. Sarana untuk Belajar Berorganisasi dan Sosialisasi</h3>\n<p>Ekskul di sekolah juga sangat pas jika diikuti oleh siswa yang cenderung pendiam dan pemalu di dalam kelas. Dengan ikut ekskul mereka bisa belajar untuk berorganisasi, berkumpul, dan bersosialisasi dengan teman yang lain. Setidaknya siswa akan mengenal dan bersosialisasi dengan teman-temannya yang tergabung di dalam ekskul yang sama.</p>\n<h3>4. Melatih Kerja Sama</h3>\n<p>Salah satu tujuan kegiatan ekstrakurikuler adalah untuk melatih kemampuan bekerja sama antara kamu dengan teman-teman. Nanti saat sudah selesai sekolah kamu harus mampu berbaur dengan teman-teman kuliah. Setelah lulus kuliah kamu pasti bekerja dan mau tidak mau harus bisa melakukan kerja tim dengan orang lain. Nah, di sinilah kesempatan kamu melatih kemampuan bekerja sama agar nantinya tidak kaget saat turun langsung ke masyarakat.</p>\n<h3>5. Melatih Sikap Disiplin dan Komitmen</h3>\n<p>Agar menjadi pribadi yang berkarakter kuat maka kamu harus bisa menjadi orang yang disiplin dan memiliki komitmen. Kamu bisa melatih sikap disiplin dan komitmen melalui kegiatan ekstrakurikuler di sekolah. Ekskul diadakan sesuai jadwal yang dibuat oleh sekolah, maka kamu harus mau disiplin mengikuti sesuai waktunya. Disiplin mengikuti ekskul sesuai jadwal artinya kamu juga belajar untuk berkomitmen.</p>"
+    },
+    {
+      "slug": "berita-kurikulum-merdeka.html",
+      "judul": "Metode Pembelajaran Untuk Kurikulum Merdeka",
+      "tanggal": "12 Jan 2023",
+      "tanggal_panjang": "12 Januari 2023",
+      "penulis": "Admin",
+      "dibaca": 114,
+      "tag": "Akademik",
+      "gambar": "",
+      "caption": "",
+      "ringkasan": "Tiga metode pembelajaran yang bisa diterapkan guru pada Kurikulum Merdeka: Think Pair Share, Jigsaw, dan Project Based Learning.",
+      "isi": "<p>Metode pembelajaran akan membantu para guru dalam melakukan pengelolaan kelas. Biasanya, jika guru tak menggunakan metode akan ada banyak peserta didik yang berkeliaran di dalam kelas entah berlari atau ramai sendiri. Hal tersebut tentu akan mengganggu teman lainnya yang sedang belajar. Kehadiran metode pembelajaran akan berpengaruh pada aktivitas belajar peserta didik sehingga bisa lebih kondusif.</p>\n<p>Namun memasuki era kurikulum baru yaitu Kurikulum Merdeka, metode yang bisa digunakan pun semakin berkembang jenisnya dan semakin interaktif. Berikut jenis-jenis metode pembelajaran yang bisa digunakan dalam Kurikulum Merdeka:</p>\n<h3>1. Model Think, Pair, Share (TPS)</h3>\n<p>Model Think, Pair, Share menargetkan pada perkembangan interaksi siswa. Dengan demikian, semangat dan rasa keingintahuan peserta didik terhadap konten pembelajaran bertambah. Sintaks sederhana pada model TPS ini dimulai dari menyajikan konten materi secara klasik.</p>\n<p>Kemudian, guru akan memasangkan para peserta didik agar mereka bisa melakukan kerja sama (<em>think-pair</em>). Pada saat melakukan kerja sama, tentu akan ada banyak diskusi yang mereka lakukan. Setelah melakukan banyak diskusi, kemudian antar peserta didik dapat saling mendemonstrasikan hasil diskusi mereka.</p>\n<h3>2. Model Pembelajaran Jigsaw</h3>\n<p>Sintaks pembelajarannya sederhana, yakni sang guru membentuk kelompok belajar yang terdiri dari beberapa peserta didik. Kemudian, setiap peserta didik pada kelompok tersebut akan memiliki tanggung jawab untuk bisa memahami secara keseluruhan materi yang akan didemonstrasikan di depan kelompok lain.</p>\n<p>Biasanya, guru akan memastikan terlebih dahulu pengelompokan berdasar kemampuan di masing-masing sub bab terkait. Setelah pembagian kelompok tersebut, guru akan memberikan waktu untuk mendiskusikan pertanyaan-pertanyaan yang sudah disediakan oleh guru. Kemudian, setelah waktu yang diberikan habis, guru meminta peserta didik untuk bersiap mempresentasikan hasil diskusinya.</p>\n<p>Tujuan dari penerapan model belajar Jigsaw yakni agar para peserta didik dapat mendalami konten materi yang diberikan oleh guru secara sempurna. Kesempurnaan itu dapat terlihat melalui bagaimana sang peserta didik mencoba menjelaskan kepada teman-temannya terkait materi yang dibawakan.</p>\n<h3>3. Metode Pembelajaran Project Based Learning</h3>\n<p>Kemudian, metode lainnya yakni metode pembelajaran Project Based Learning (PBL). PBL merupakan upaya pendekatan pembelajaran yang memberikan berbagai kesempatan siswa untuk dapat mengkaji dan mendalami ilmu pengetahuan yang sudah diajarkan sekaligus mengembangkan kemampuan melalui upaya <em>problem solving</em> dan investigasi.</p>\n<p>Menurut J. Striver dan Brandon Goodman, keduanya memaknai bahwa PBL merupakan upaya pendekatan pengajaran yang berlandaskan pada kegiatan belajar dan pemberian tugas nyata yang akan menjadi tantangan bagi siswa untuk bisa dipecahkan oleh para anggota kelompoknya.</p>\n<p>Nah, itulah berbagai metode pembelajaran Kurikulum Merdeka yang bisa dijadikan referensi bagi para guru. Dalam penerapannya, tak mudah memang untuk mencapai target sesuai dengan keunggulan metode tersebut. Namun tidak ada salahnya bila dicoba beberapa kali, sebab penerapan sekali memang tak akan bisa memberikan dampak yang berpengaruh.</p>\n<p class=\"src\">Dilansir dari www.gurubelajar.id</p>"
+    }
+  ],
+  "galeri": [
+    {
+      "judul": "Kegiatan Belajar Mengajar",
+      "kategori": "Akademik",
+      "foto": [
+        {
+          "src": "images/galeri-kbm.webp",
+          "caption": "Kegiatan belajar mengajar di kelas"
+        },
+        {
+          "src": "images/galeri-kbm-2.webp",
+          "caption": "Pelaksanaan Tes Kompetensi Akademik"
+        }
+      ]
+    },
+    {
+      "judul": "Kegiatan Senam Bersama Setiap Hari Selasa",
+      "kategori": "Kesehatan",
+      "foto": [
+        {
+          "src": "images/galeri-senam.webp",
+          "caption": "Senam bersama setiap hari Selasa"
+        }
+      ]
+    },
+    {
+      "judul": "Pembiasaan Tadarus Al-Qur'an Setiap Hari Jumat",
+      "kategori": "Keagamaan",
+      "foto": [
+        {
+          "src": "images/galeri-tadarus.jpg",
+          "caption": "Pembiasaan tadarus Al-Qur'an setiap hari Jumat"
+        }
+      ]
+    },
+    {
+      "judul": "Kantin Sehat Sekolah",
+      "kategori": "Gizi & Kesehatan",
+      "foto": [
+        {
+          "src": "images/galeri-kantin.jpg",
+          "caption": "Kantin sehat sekolah"
+        }
+      ]
+    },
+    {
+      "judul": "Kegiatan UKS",
+      "kategori": "Kesehatan",
+      "foto": [
+        {
+          "src": "images/galeri-uks.jpeg",
+          "caption": "Kegiatan UKS"
+        }
+      ]
+    },
+    {
+      "judul": "Pengembangan Kompetensi Guru",
+      "kategori": "Profesionalisme",
+      "foto": [
+        {
+          "src": "images/galeri-guru.jpg",
+          "caption": "Pengembangan kompetensi guru"
+        }
+      ]
+    },
+    {
+      "judul": "Kegiatan Upacara Bendera",
+      "kategori": "Nasionalisme",
+      "foto": [
+        {
+          "src": "images/galeri-upacara.webp",
+          "caption": "Upacara bendera"
+        }
+      ]
+    },
+    {
+      "judul": "Kegiatan Kepanduan Hizbul Wathan",
+      "kategori": "Kepanduan",
+      "foto": [
+        {
+          "src": "images/galeri-hw.webp",
+          "caption": "Ceria Pandu Athfal (CPA) 2026"
+        }
+      ]
+    }
+  ],
+  "video": [
+    {
+      "id": "7_qZ6qGf_yc",
+      "judul": "Wisata Edukasi MI Muhammadiyah Waru Tahun 2023"
+    },
+    {
+      "id": "FIg_djHZ0k0",
+      "judul": "Upacara Peringatan HUT RI ke-77 Tahun 2022"
+    },
+    {
+      "id": "LCDdNn-7ggg",
+      "judul": "Penampilan Angklung MI Muhammadiyah Waru"
+    },
+    {
+      "id": "c96muhVCWMc",
+      "judul": "Tari Kreasi Papua siswa MI Muhammadiyah Waru"
+    }
+  ],
+  "guru": [
+    {
+      "nama": "Jiyar, S.Pd.I.",
+      "mapel": "—",
+      "foto": "images/guru-jiyar.webp",
+      "tag": ""
+    },
+    {
+      "nama": "Khusnul Khotimah, S.Ag., M.Pd.",
+      "mapel": "—",
+      "foto": "images/guru-khusnul.webp",
+      "tag": "Kepala Madrasah"
+    },
+    {
+      "nama": "Luqman Ariwibowo, S.Pd.",
+      "mapel": "PJOK",
+      "foto": "images/guru-luqman.webp",
+      "tag": ""
+    },
+    {
+      "nama": "Siti Mufiddatunna",
+      "mapel": "—",
+      "foto": "images/guru-mufid.webp",
+      "tag": ""
+    },
+    {
+      "nama": "Suraji, S.Pd.I.",
+      "mapel": "—",
+      "foto": "images/guru-suraji.webp",
+      "tag": ""
+    },
+    {
+      "nama": "Surani, S.Pd.I.",
+      "mapel": "—",
+      "foto": "images/guru-surani.webp",
+      "tag": ""
+    },
+    {
+      "nama": "TRI NURUL IFTIANA, S.Pd",
+      "mapel": "—",
+      "foto": "images/guru-nurul.webp",
+      "tag": ""
+    }
+  ],
+  "staf": [
+    {
+      "nama": "EARLY RISER ANINDYA JOEWONO P",
+      "nip": "—",
+      "foto": "images/staf-default.jpeg"
+    },
+    {
+      "nama": "KAMIL",
+      "nip": "—",
+      "foto": "images/staf-default.jpeg"
+    },
+    {
+      "nama": "MUNDAKIR",
+      "nip": "—",
+      "foto": "images/staf-default.jpeg"
+    },
+    {
+      "nama": "PURWANTO",
+      "nip": "—",
+      "foto": "images/staf-default.jpeg"
+    },
+    {
+      "nama": "SEPTIAN MAULIDANI",
+      "nip": "—",
+      "foto": "images/staf-default.jpeg"
+    }
+  ],
+  "siswa": [
+    "Ahmad Syafii",
+    "Kurnia Siti Larasati",
+    "Lindaweni Nur Fadhilah"
+  ],
+  "kelas": [
+    {
+      "no": 1,
+      "kelas": "VII A",
+      "jurusan": "VII",
+      "wali": "Sabar, S.Pd"
+    },
+    {
+      "no": 2,
+      "kelas": "VII B",
+      "jurusan": "VII",
+      "wali": "Ahmad, S.Pd"
+    },
+    {
+      "no": 3,
+      "kelas": "VII C",
+      "jurusan": "VII",
+      "wali": "Nurul, S.Pd"
+    },
+    {
+      "no": 4,
+      "kelas": "VII D",
+      "jurusan": "VII",
+      "wali": "Sabar, S.Pd"
+    },
+    {
+      "no": 5,
+      "kelas": "VIII A",
+      "jurusan": "VIII",
+      "wali": "Ahmad, S.Pd"
+    },
+    {
+      "no": 6,
+      "kelas": "VIII B",
+      "jurusan": "VIII",
+      "wali": "Nurul, S.Pd"
+    },
+    {
+      "no": 7,
+      "kelas": "VIII C",
+      "jurusan": "VIII",
+      "wali": "Sabar, S.Pd"
+    },
+    {
+      "no": 8,
+      "kelas": "VIII D",
+      "jurusan": "VIII",
+      "wali": "Ahmad, S.Pd"
+    },
+    {
+      "no": 9,
+      "kelas": "IX A",
+      "jurusan": "IX",
+      "wali": "Nurul, S.Pd"
+    },
+    {
+      "no": 10,
+      "kelas": "IX B",
+      "jurusan": "IX",
+      "wali": "Sabar, S.Pd"
+    }
+  ],
+  "alumni": {
+    "judul_kosong": "Belum ada data alumni",
+    "pesan": "Website sumber hanya menampilkan pesan: “Bagi alumni yang belum tercantum di daftar silahkan isi formulir alumni”, tanpa satu pun nama alumni."
+  },
+  "mading": [
+    {
+      "kat": "MAD 1",
+      "foto": "images/mading-1.png",
+      "judul": "Puisi Singkat",
+      "penulis": "anindya.joepu@gmail.com"
+    },
+    {
+      "kat": "MAD 2",
+      "foto": "images/mading-2.jpg",
+      "judul": "Karya Bu Marina",
+      "penulis": "anindya.joepu@gmail.com"
+    },
+    {
+      "kat": "MAD 3",
+      "foto": "images/mading-3.jpg",
+      "judul": "Karya Nayla",
+      "penulis": "anindya.joepu@gmail.com"
+    }
+  ],
+  "link_akademik": [
+    {
+      "judul": "Laporan BOS Kemdikbud",
+      "url": "https://bos.kemdikbud.go.id/session"
+    },
+    {
+      "judul": "Layanan GTK",
+      "url": "https://gtk.belajar.kemdikbud.go.id/"
+    },
+    {
+      "judul": "Laporan Permindok",
+      "url": "http://permindok.org/permindok-r/index3.php"
+    },
+    {
+      "judul": "Perpustakaan Digital Edoo",
+      "url": "https://app.edoo.id/login"
+    }
+  ],
+  "fasilitas": [
+    {
+      "anchor": "perpustakaan",
+      "nama": "Ruang Perpustakaan",
+      "icon": "book",
+      "desc": "Pusat literasi dan sumber belajar siswa."
+    },
+    {
+      "anchor": "uks",
+      "nama": "Ruang UKS",
+      "icon": "cross",
+      "desc": "Unit Kesehatan Sekolah untuk penanganan pertama siswa."
+    },
+    {
+      "anchor": "mushola",
+      "nama": "Ruang Mushola",
+      "icon": "mosque",
+      "desc": "Tempat ibadah dan pembiasaan sholat berjamaah."
+    },
+    {
+      "anchor": "anbk",
+      "nama": "Ruang ANBK",
+      "icon": "monitor",
+      "desc": "Ruang pelaksanaan Asesmen Nasional Berbasis Komputer."
+    },
+    {
+      "anchor": "parkiran-motor",
+      "nama": "Parkiran Motor",
+      "icon": "motor",
+      "desc": "Area parkir kendaraan bermotor guru dan wali siswa."
+    },
+    {
+      "anchor": "parkiran-sepeda",
+      "nama": "Parkiran Sepeda",
+      "icon": "bike",
+      "desc": "Area parkir sepeda siswa."
+    },
+    {
+      "anchor": "panggung",
+      "nama": "Panggung Sekolah",
+      "icon": "mic",
+      "desc": "Panggung kegiatan upacara, pentas seni, dan wisuda."
+    },
+    {
+      "anchor": "pos-jaga",
+      "nama": "Pos Jaga",
+      "icon": "shield",
+      "desc": "Pos keamanan dan pelayanan tamu madrasah."
+    }
+  ],
+  "kalender": {
+    "tahun": 2026
+  },
+  "struktur": {
+    "foto": "images/struktur-organisasi.png",
+    "caption": "Bagan struktur organisasi MI Muhammadiyah Waru — dipublikasikan 03 Mei 2023, dibaca 135 kali di website sumber."
+  },
+  "ppdb": {
+    "kicker": "Langkah berikutnya",
+    "judul": "Mari mulai perjalanan belajar bersama.",
+    "teks": "Tertarik mengenal MI Muhammadiyah Waru lebih dekat? Hubungi madrasah untuk informasi penerimaan peserta didik baru, jadwal kunjungan, dan proses pendaftaran terbaru.",
+    "side_label": "HUBUNGI KAMI",
+    "side_big": "Punya pertanyaan?",
+    "side_teks": "Kami siap membantu Anda mengenal madrasah kami."
+  }
+}
