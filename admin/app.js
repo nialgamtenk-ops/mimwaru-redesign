@@ -226,11 +226,32 @@ function listNode(spec, get, set) {
     (get() || []).forEach((val, i) => {
       const row = el('div', 'lrow');
       let inp;
-      if (spec.item === 'textarea') { inp = el('textarea'); inp.style.minHeight = '60px'; }
-      else if (spec.item === 'image') { inp = el('input'); inp.type = 'text'; inp.placeholder = 'images/...'; }
-      else { inp = el('input'); inp.type = 'text'; }
-      inp.value = val || '';
-      inp.oninput = () => { const a = get(); a[i] = inp.value; set(a); touch(); };
+      if (spec.item === 'textarea') {
+        inp = el('textarea'); inp.style.minHeight = '60px'; inp.value = val || '';
+        inp.oninput = () => { const a = get(); a[i] = inp.value; set(a); touch(); };
+      } else if (spec.item === 'image') {
+        inp = el('input'); inp.type = 'file'; inp.accept = 'image/*';
+        const cur = el('div', 'cur', esc(val || 'belum ada'));
+        inp.onchange = () => {
+          const f = inp.files[0]; if (!f) return;
+          const rd = new FileReader();
+          rd.onload = () => {
+            const ext = (f.name.split('.').pop() || 'png').toLowerCase();
+            const path = 'images/up-' + Date.now().toString(36) + '.' + ext;
+            pending[path] = rd.result.split(',')[1];
+            const a = get(); a[i] = path; set(a); touch(); cur.textContent = path;
+            toast('Gambar siap diunggah: ' + path);
+          };
+          rd.readAsDataURL(f);
+        };
+        row.appendChild(inp); row.appendChild(cur);
+        const del2 = el('button', null, '&times;');
+        del2.onclick = () => { const a = get(); a.splice(i, 1); set(a); touch(); draw(); };
+        row.appendChild(del2); list.appendChild(row); return;
+      } else {
+        inp = el('input'); inp.type = 'text'; inp.value = val || '';
+        inp.oninput = () => { const a = get(); a[i] = inp.value; set(a); touch(); };
+      }
       const del = el('button', null, '&times;');
       del.onclick = () => { const a = get(); a.splice(i, 1); set(a); touch(); draw(); };
       row.appendChild(inp); row.appendChild(del);
@@ -331,7 +352,12 @@ function openCollection(key, meta) {
 
   function labelOf(it) { return it.judul || it.nama || it.kat || it.kelas || it.title || String(it); }
   function subOf(it) { return [it.kategori, it.tag, it.mapel, it.wali, it.url, it.tanggal].filter(Boolean).join(' · ') || ''; }
-  function imgOf(it) { return it.gambar || it.foto || (it.foto && it.foto[0] && it.foto[0].src) || (Array.isArray(it.foto) ? '' : it.foto) || ''; }
+  function imgOf(it) {
+    if (it.gambar) return it.gambar;
+    if (Array.isArray(it.foto)) return (it.foto[0] && it.foto[0].src) || '';
+    if (typeof it.foto === 'string') return it.foto;
+    return '';
+  }
 
   function draw() {
     wrap.innerHTML = '';
