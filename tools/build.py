@@ -157,8 +157,9 @@ def build_index():
     h, hero, nl, sm, vm, pf, pg, pp = (C[k2] for k2 in
         ("hero", "hero", "nilai", "sambutan", "visi_misi", "profil", "program", "ppdb"))
 
+    act = ' class="active"'
     slides = "".join(
-        f'        <img src="{s}" alt="Kegiatan di {SITE["nama"]}"{" class=\"active\"" if i == 0 else ""}>\n'
+        '        <img src="%s" alt="Kegiatan di %s"%s>\n' % (s, SITE["nama"], act if i == 0 else "")
         for i, s in enumerate(hero["slides"]))
 
     nilai = "".join(
