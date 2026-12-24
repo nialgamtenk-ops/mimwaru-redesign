@@ -389,7 +389,7 @@ def build_index():
     <div class="sec-head reveal">
       <span class="kicker">Galeri Kegiatan</span>
     </div>
-    <div class="gal-grid" tabindex="0">
+    <div class="gal-grid">
 {chr(10).join(gal)}
     </div>
   </div>

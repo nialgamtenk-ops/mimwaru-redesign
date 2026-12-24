@@ -349,19 +349,23 @@ section{padding:6rem 0}
 .galeri{background:linear-gradient(170deg,var(--green-900),var(--green-950));color:#fff;position:relative;overflow:hidden}
 .galeri .sec-head h2{color:#fff}
 .galeri .sec-head p{color:#a9d8c2}
-/* Galeri: strip horizontal yang bisa disisir (swipe native di sentuh,
-   drag+momentum di mouse). Scrollbar disembunyikan, snap lembut. */
+/* Galeri: fallback tanpa JS/GSAP = strip yang bisa disisir manual.
+   Bila GSAP aktif, JS menambah class .gal-pin -> mode pinned horizontal:
+   seksi dikunci di viewport, scroll vertikal menggerakkan kartu ke samping. */
 .gal-grid{
   display:flex;gap:1.4rem;
   overflow-x:auto;scroll-snap-type:x proximity;
   -webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
-  scrollbar-width:none;cursor:grab;
+  scrollbar-width:none;
   margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);
   padding:.3rem max(4vw, 50vw - 590px) 1.2rem;
 }
 .gal-grid::-webkit-scrollbar{display:none}
-.gal-grid:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.gal-grid.dragging{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.galeri.gal-pin{overflow:hidden}
+.galeri.gal-pin .gal-grid{
+  overflow:visible;scroll-snap-type:none;
+  width:max-content;margin:0;will-change:transform;
+}
 .gal-item{
   position:relative;border-radius:var(--radius);overflow:hidden;height:230px;cursor:pointer;
   background:var(--green-800);

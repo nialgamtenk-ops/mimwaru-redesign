@@ -36,6 +36,28 @@
       });
     }
 
+    // Galeri: pinned horizontal — seksi dikunci, scroll bawah menggeser kartu.
+    (function () {
+      var sec = document.querySelector('.galeri');
+      var track = sec && sec.querySelector('.gal-grid');
+      if (!sec || !track) return;
+      sec.classList.add('gal-pin');
+      var dist = function () { return Math.max(0, track.scrollWidth - window.innerWidth); };
+      gsap.to(track, {
+        x: function () { return -dist(); },
+        ease: 'none',
+        scrollTrigger: {
+          trigger: sec,
+          start: 'top top',
+          end: function () { return '+=' + dist(); },
+          pin: true,
+          scrub: .9,
+          anticipatePin: 1,
+          invalidateOnRefresh: true
+        }
+      });
+    })();
+
     // Garis tipis / aksen pada kartu tampil bertahap.
     gsap.from('.stats .stat', {
       scrollTrigger: { trigger: '.stats', start: 'top 85%', once: true },
@@ -85,44 +107,7 @@
     });
   }
 
-  /* --- Galeri: drag mouse + momentum (sentuh pakai swipe native) --- */
-  function initGalDrag() {
-    var g = document.querySelector('.gal-grid');
-    if (!g) return;
-    var down = false, sx = 0, sl = 0, moved = 0, v = 0, lx = 0, lt = 0, raf = null;
-    g.addEventListener('pointerdown', function (e) {
-      if (e.pointerType !== 'mouse' || e.button !== 0) return;
-      down = true; moved = 0; sx = e.clientX; sl = g.scrollLeft; v = 0; lx = e.clientX; lt = performance.now();
-      if (raf) { cancelAnimationFrame(raf); raf = null; }
-      g.classList.add('dragging');
-    });
-    window.addEventListener('pointermove', function (e) {
-      if (!down) return;
-      var dx = e.clientX - sx;
-      moved = Math.max(moved, Math.abs(dx));
-      g.scrollLeft = sl - dx;
-      var now = performance.now(), dt = now - lt;
-      if (dt > 0) v = .8 * v + .2 * ((e.clientX - lx) / dt * -16.7);
-      lx = e.clientX; lt = now;
-    });
-    window.addEventListener('pointerup', function () {
-      if (!down) return;
-      down = false; g.classList.remove('dragging');
-      if (reduce) return;
-      var glide = function () {
-        v *= .94;
-        if (Math.abs(v) < .4) { raf = null; return; }
-        g.scrollLeft += v;
-        raf = requestAnimationFrame(glide);
-      };
-      if (Math.abs(v) > 1) raf = requestAnimationFrame(glide);
-    });
-    g.addEventListener('click', function (e) {
-      if (moved > 6) { e.preventDefault(); e.stopPropagation(); moved = 0; }
-    }, true);
-  }
-
-  function boot() { initWords(); initCount(); initGalDrag(); }
+  function boot() { initWords(); initCount(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
 })();
