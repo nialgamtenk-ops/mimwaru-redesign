@@ -88,6 +88,11 @@ const OBJ = {
     { k: 'nama', l: 'Nama madrasah', t: 'text' }, { k: 'tagline', l: 'Tagline', t: 'text' },
     { k: 'deskripsi', l: 'Deskripsi (meta)', t: 'textarea' }, { k: 'domain', l: 'Domain resmi', t: 'text' },
     { k: 'npsn', l: 'NPSN', t: 'text' }, { k: 'tahun', l: 'Tahun copyright', t: 'text' }] },
+  efek: { title: 'Efek Animasi', desc: 'Nyalakan/matikan efek motion situs. Berlaku setelah Simpan & Terbitkan.', fields: [
+    { k: 'word_reveal', l: 'Word-reveal judul', t: 'bool', h: 'Judul seksi muncul per-kata saat di-scroll' },
+    { k: 'count_up', l: 'Count-up angka', t: 'bool', h: 'Angka "Madrasah dalam angka" menghitung dari 0' },
+    { k: 'marquee', l: 'Marquee ticker', t: 'bool', h: 'Ticker berita berjalan mulus dengan fade di tepi' },
+    { k: 'stacked_cards', l: 'Stacked cards program', t: 'bool', h: 'Kartu Program Unggulan menumpuk saat di-scroll' }] },
   kontak: { title: 'Kontak & Alamat', desc: 'Tampil di topbar, footer, dan halaman kontak.', fields: [
     { k: 'alamat_singkat', l: 'Alamat singkat (topbar)', t: 'text' }, { k: 'alamat_lengkap', l: 'Alamat lengkap (footer)', t: 'text' },
     { k: 'email', l: 'Email', t: 'text' }, { k: 'jam_kerja', l: 'Jam layanan', t: 'text' }] },
@@ -146,6 +151,7 @@ const NAV = [
   { g: 'Pengaturan' },
   { id: 'site', l: 'Identitas Situs', o: 'site' },
   { id: 'kontak', l: 'Kontak', o: 'kontak' },
+  { id: 'efek', l: 'Efek Animasi', o: 'efek' },
   { id: 'link', l: 'Link Akademik', c: 'link_akademik' }
 ];
 
@@ -172,6 +178,17 @@ function renderNav() {
 /* ---------------- field renderer ---------------- */
 function fieldNode(spec, get, set) {
   const wrap = el('div', 'field');
+  if (spec.t === 'bool') {
+    const lab = el('label');
+    lab.style.cssText = 'display:flex;align-items:center;gap:.65rem;font-size:.92rem;font-weight:600;color:var(--g900);text-transform:none;letter-spacing:0;margin:0';
+    const cb = el('input'); cb.type = 'checkbox'; cb.checked = !!get();
+    cb.style.cssText = 'width:18px;height:18px;accent-color:var(--g700);flex:none';
+    cb.onchange = () => { set(cb.checked); touch(); };
+    lab.appendChild(cb); lab.appendChild(document.createTextNode(spec.l));
+    wrap.appendChild(lab);
+    if (spec.h) wrap.appendChild(el('div', 'hint', esc(spec.h)));
+    return wrap;
+  }
   wrap.appendChild(el('label', null, esc(spec.l)));
   let input;
   if (spec.t === 'textarea' || spec.t === 'html') {

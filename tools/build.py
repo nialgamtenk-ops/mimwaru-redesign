@@ -18,6 +18,12 @@ DIST = os.path.join(ROOT, "dist")
 C = json.load(open(DATA, encoding="utf-8"))
 SITE, K = C["site"], C["kontak"]
 
+EFEK = C.get("efek", {})
+DW = " data-words" if EFEK.get("word_reveal") else ""
+STACK = EFEK.get("stacked_cards", False)
+COUNTUP = EFEK.get("count_up", False)
+
+
 STYLES = open(os.path.join(SRC, "styles.css"), encoding="utf-8").read()
 PAGECSS = open(os.path.join(SRC, "page.css"), encoding="utf-8").read()
 SCRIPTS = open(os.path.join(SRC, "scripts.html"), encoding="utf-8").read()
@@ -25,6 +31,8 @@ SCRIPTS = open(os.path.join(SRC, "scripts.html"), encoding="utf-8").read()
 SHELL_TOP = (open(os.path.join(SRC, "shell_top.html"), encoding="utf-8").read()
              .replace("{{ALAMAT_SINGKAT}}", K["alamat_singkat"])
              .replace("{{EMAIL}}", K["email"]))
+if EFEK.get("marquee"):
+    SHELL_TOP = SHELL_TOP.replace('<div class="ticker-track">', '<div class="ticker-track fx-marquee">')
 SHELL_FOOT = (open(os.path.join(SRC, "shell_footer.html"), encoding="utf-8").read()
               .replace("{{ALAMAT_LENGKAP}}", K["alamat_lengkap"])
               .replace("{{EMAIL}}", K["email"])
@@ -113,6 +121,10 @@ def head(title, desc):
 
 
 def page(slug, title, desc, body, sub=True, extra=""):
+    if DW:
+        body = body.replace("<h2>", "<h2" + DW + ">")
+        if sub:
+            body = body.replace("<h1>", "<h1" + DW + ">")
     top, foot = (SUB_TOP, SUB_FOOT) if sub else (SHELL_TOP, SHELL_FOOT)
     html = head(title, desc) + top + "\n" + body + "\n" + foot + "\n" + SCRIPTS + extra + "\n</body>\n</html>\n"
     out = os.path.join(DIST, slug)
@@ -180,8 +192,18 @@ def build_index():
 
     tabel = "".join(f"          <tr><th>{k2}</th><td>{v}</td></tr>\n" for k2, v in pf["tabel"])
 
-    progs = "".join(
-        f"""      <article class="prog-card reveal">
+    if STACK:
+        progs = "".join(
+            f"""      <article class="prog-card" style="--i:{i}">
+        <span class="prog-ic">{icon(it["icon"])}</span>
+        <span class="prog-no">0{i+1} / PROGRAM</span>
+        <h3>{it["judul"]}</h3>
+        <p>{it["desc"]}</p>
+      </article>
+""" for i, it in enumerate(pg["items"]))
+    else:
+        progs = "".join(
+            f"""      <article class="prog-card reveal">
         <span class="prog-ic">{icon(it["icon"])}</span>
         <h3>{it["judul"]}</h3>
         <p>{it["desc"]}</p>
@@ -215,6 +237,15 @@ def build_index():
         <img src="{a["foto"][0]["src"]}" alt="{esc(a["judul"])}">
         <div class="overlay"><h3>{esc(a["judul"])}</h3><span>{a["kategori"]}</span></div>
       </div>""")
+
+    def num(v):
+        return f'<span class="countup" data-target="{v}">{v}</span>' if COUNTUP else str(v)
+    angka_items = "".join(
+        f'      <div><div class="num">{num(v)}</div><div class="lbl">{l}</div></div>\n'
+        for v, l in [(len(C["guru"]), "Guru &amp; Pendidik"),
+                     (len(C["staf"]), "Tenaga Kependidikan"),
+                     (len(C["kelas"]), "Rombongan Belajar"),
+                     (len(C["galeri"]), "Album Kegiatan")])
 
     body = f"""
 <!-- ===== HERO ===== -->
@@ -261,6 +292,14 @@ def build_index():
   <div class="container">
     <div class="stats-grid reveal">
 {nilai}    </div>
+  </div>
+</div>
+
+<!-- ===== MADRASAH DALAM ANGKA ===== -->
+<div class="angka">
+  <div class="container">
+    <div class="angka-grid">
+{angka_items}    </div>
   </div>
 </div>
 
@@ -331,7 +370,7 @@ def build_index():
 </section>
 
 <!-- ===== PROGRAM ===== -->
-<section class="program pattern-dark" id="program">
+<section class="program pattern-dark{' fx-stack' if STACK else ''}" id="program">
   <div class="container">
     <div class="sec-head center reveal">
       <span class="kicker">{pg["head_kicker"]}</span>

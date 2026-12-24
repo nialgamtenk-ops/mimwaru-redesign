@@ -363,7 +363,7 @@
   ],
   "staf": [
     {
-      "nama": "ANINDYA JOEWONO P",
+      "nama": "EARLY RISER ANINDYA JOEWONO P",
       "nip": "—",
       "foto": "images/staf-default.jpeg"
     },
@@ -396,8 +396,8 @@
   "kelas": [
     {
       "no": 1,
-      "kelas": "1",
-      "jurusan": "Satu",
+      "kelas": "VII A",
+      "jurusan": "VII",
       "wali": "Sabar, S.Pd"
     },
     {
@@ -561,5 +561,11 @@
     "side_label": "HUBUNGI KAMI",
     "side_big": "Punya pertanyaan?",
     "side_teks": "Kami siap membantu Anda mengenal madrasah kami."
+  },
+  "efek": {
+    "word_reveal": true,
+    "count_up": true,
+    "marquee": true,
+    "stacked_cards": true
   }
 }
