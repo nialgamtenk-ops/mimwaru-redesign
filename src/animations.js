@@ -36,28 +36,6 @@
       });
     }
 
-    // Galeri: pinned horizontal — seksi dikunci, scroll bawah menggeser kartu.
-    (function () {
-      var sec = document.querySelector('.galeri');
-      var track = sec && sec.querySelector('.gal-grid');
-      if (!sec || !track) return;
-      sec.classList.add('gal-pin');
-      var dist = function () { return Math.max(0, track.scrollWidth - window.innerWidth); };
-      gsap.to(track, {
-        x: function () { return -dist(); },
-        ease: 'none',
-        scrollTrigger: {
-          trigger: sec,
-          start: 'top top',
-          end: function () { return '+=' + dist(); },
-          pin: true,
-          scrub: .9,
-          anticipatePin: 1,
-          invalidateOnRefresh: true
-        }
-      });
-    })();
-
     // Garis tipis / aksen pada kartu tampil bertahap.
     gsap.from('.stats .stat', {
       scrollTrigger: { trigger: '.stats', start: 'top 85%', once: true },
