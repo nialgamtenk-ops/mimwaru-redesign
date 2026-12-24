@@ -649,32 +649,6 @@ footer h4{font-size:.79rem;text-transform:uppercase;letter-spacing:.1em}
 [data-words] .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.1em;margin-bottom:-.1em}
 [data-words] .w>i{display:inline-block;font-style:inherit;will-change:transform,opacity}
 
-/* ============ EFEK 2: MADRASAH DALAM ANGKA ============ */
-.angka{background:var(--green-950);color:#fff;padding:4.4rem 0 4.8rem;position:relative;overflow:hidden}
-.angka::before{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px);
-  background-size:64px 64px;
-  -webkit-mask-image:radial-gradient(75% 95% at 50% 0%,#000 25%,transparent 100%);
-  mask-image:radial-gradient(75% 95% at 50% 0%,#000 25%,transparent 100%)}
-.angka::after{content:"";position:absolute;inset:0;background:radial-gradient(560px 240px at 88% -12%,rgba(217,164,65,.2),transparent 70%);pointer-events:none}
-.angka .container{position:relative;z-index:1}
-.angka-head{display:flex;flex-direction:column;gap:.55rem;margin-bottom:2.9rem}
-.angka-head .eyebrow{color:var(--gold)}
-.angka-head h2{color:#fff;font-size:clamp(1.7rem,3.2vw,2.5rem);letter-spacing:-.03em;margin:0}
-.angka-grid{display:grid;grid-template-columns:repeat(4,1fr)}
-.angka-grid>div{padding:1.5rem 1.6rem;border-left:1px solid rgba(255,255,255,.16)}
-.angka-grid>div:first-child{border-left:0;padding-left:0}
-.angka .num{font-family:'Manrope',sans-serif;font-size:clamp(2.5rem,4.6vw,3.8rem);font-weight:800;color:var(--gold-light);letter-spacing:-.05em;line-height:1;display:block}
-.angka .lbl{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:#9fc0b3;margin-top:.65rem}
-@media(max-width:760px){
-  .angka{padding:3.4rem 0 3.8rem}
-  .angka-head{margin-bottom:2rem}
-  .angka-grid{grid-template-columns:1fr 1fr}
-  .angka-grid>div{border-left:0;border-top:1px solid rgba(255,255,255,.16);padding:1.25rem .5rem 1.25rem 0}
-  .angka-grid>div:nth-child(even){border-left:1px solid rgba(255,255,255,.16);padding-left:1.3rem}
-  .angka-grid>div:nth-child(-n+2){border-top:0;padding-top:0}
-}
-
 /* ============ EFEK 3: MARQUEE TICKER (fade tepi) ============ */
 .fx-marquee{
   -webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);
@@ -683,20 +657,14 @@ footer h4{font-size:.79rem;text-transform:uppercase;letter-spacing:.1em}
 .fx-marquee .ticker-inner{animation-duration:40s}
 @media (prefers-reduced-motion:reduce){.ticker-inner{animation:none !important}}
 
-/* ============ EFEK 4: STACKED CARDS (program) ============ */
-.fx-stack .prog-grid{display:block;max-width:860px;margin:0 auto}
+/* ============ EFEK 4: STACKED CARDS (program) — murni gerak,样式 teks asli tetap ============ */
+.fx-stack .prog-grid{display:block;max-width:760px;margin:0 auto}
 .fx-stack .prog-card{
-  position:sticky;top:calc(96px + var(--i) * 16px);
-  display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.3rem;align-items:start;
-  background:var(--cream);color:var(--ink);border:1px solid rgba(6,78,59,.12);
-  border-radius:24px;padding:1.7rem 1.9rem;margin-bottom:1.3rem;
-  box-shadow:0 -10px 34px -14px rgba(3,33,26,.45);
-  transform-origin:top center;
+  position:sticky;top:calc(96px + var(--i) * 14px);
+  margin-bottom:1.2rem;transform-origin:top center;
+  box-shadow:0 -12px 32px -16px rgba(3,33,26,.4);
 }
-.fx-stack .prog-card .prog-ic{grid-row:span 2;background:var(--green-800);color:var(--gold-light)}
-.fx-stack .prog-card h3{font-size:1.18rem;letter-spacing:-.03em;align-self:center}
-.fx-stack .prog-card p{grid-column:2;color:var(--muted)}
-.fx-stack .prog-card .prog-no{grid-column:2;font-family:'Manrope',sans-serif;font-size:.68rem;letter-spacing:.16em;color:var(--gold);font-weight:800}
+.fx-stack .prog-card:hover{transform:none}
 @media(max-width:860px){
-  .fx-stack .prog-card{position:static;top:auto;grid-template-columns:auto 1fr;padding:1.3rem 1.3rem}
+  .fx-stack .prog-card{position:static;top:auto}
 }

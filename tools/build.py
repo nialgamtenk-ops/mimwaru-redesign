@@ -21,7 +21,6 @@ SITE, K = C["site"], C["kontak"]
 EFEK = C.get("efek", {})
 DW = " data-words" if EFEK.get("word_reveal") else ""
 STACK = EFEK.get("stacked_cards", False)
-COUNTUP = EFEK.get("count_up", False)
 
 
 STYLES = open(os.path.join(SRC, "styles.css"), encoding="utf-8").read()
@@ -202,7 +201,6 @@ def build_index():
         progs = "".join(
             f"""      <article class="prog-card" style="--i:{i}">
         <span class="prog-ic">{icon(it["icon"])}</span>
-        <span class="prog-no">0{i+1} / PROGRAM</span>
         <h3>{it["judul"]}</h3>
         <p>{it["desc"]}</p>
       </article>
@@ -243,15 +241,6 @@ def build_index():
         <img src="{a["foto"][0]["src"]}" alt="{esc(a["judul"])}">
         <div class="overlay"><h3>{esc(a["judul"])}</h3><span>{a["kategori"]}</span></div>
       </div>""")
-
-    def num(v):
-        return f'<span class="countup" data-target="{v}">{v}</span>' if COUNTUP else str(v)
-    angka_items = "".join(
-        f'      <div><div class="num">{num(v)}</div><div class="lbl">{l}</div></div>\n'
-        for v, l in [(len(C["guru"]), "Guru &amp; Pendidik"),
-                     (len(C["staf"]), "Tenaga Kependidikan"),
-                     (len(C["kelas"]), "Rombongan Belajar"),
-                     (len(C["galeri"]), "Album Kegiatan")])
 
     body = f"""
 <!-- ===== HERO ===== -->
@@ -298,18 +287,6 @@ def build_index():
   <div class="container">
     <div class="stats-grid reveal">
 {nilai}    </div>
-  </div>
-</div>
-
-<!-- ===== MADRASAH DALAM ANGKA ===== -->
-<div class="angka">
-  <div class="container">
-    <div class="angka-head">
-      <span class="eyebrow">Data Singkat</span>
-      <h2>Madrasah dalam Angka</h2>
-    </div>
-    <div class="angka-grid">
-{angka_items}    </div>
   </div>
 </div>
 
@@ -411,8 +388,6 @@ def build_index():
   <div class="container">
     <div class="sec-head reveal">
       <span class="kicker">Galeri Kegiatan</span>
-      <h2>Momen Indah di Madrasah Kami</h2>
-      <p>Dokumentasi kegiatan belajar mengajar dan pembiasaan baik yang dilakukan setiap hari.</p>
     </div>
     <div class="gal-grid">
 {chr(10).join(gal)}

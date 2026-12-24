@@ -564,7 +564,6 @@
   },
   "efek": {
     "word_reveal": true,
-    "count_up": true,
     "marquee": true,
     "stacked_cards": true
   }

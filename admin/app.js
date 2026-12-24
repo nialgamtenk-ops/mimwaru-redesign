@@ -90,7 +90,6 @@ const OBJ = {
     { k: 'npsn', l: 'NPSN', t: 'text' }, { k: 'tahun', l: 'Tahun copyright', t: 'text' }] },
   efek: { title: 'Efek Animasi', desc: 'Nyalakan/matikan efek motion situs. Berlaku setelah Simpan & Terbitkan.', fields: [
     { k: 'word_reveal', l: 'Word-reveal judul', t: 'bool', h: 'Judul seksi muncul per-kata saat di-scroll' },
-    { k: 'count_up', l: 'Count-up angka', t: 'bool', h: 'Angka "Madrasah dalam angka" menghitung dari 0' },
     { k: 'marquee', l: 'Marquee ticker', t: 'bool', h: 'Ticker berita berjalan mulus dengan fade di tepi' },
     { k: 'stacked_cards', l: 'Stacked cards program', t: 'bool', h: 'Kartu Program Unggulan menumpuk saat di-scroll' }] },
   kontak: { title: 'Kontak & Alamat', desc: 'Tampil di topbar, footer, dan halaman kontak.', fields: [

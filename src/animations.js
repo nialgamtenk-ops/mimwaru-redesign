@@ -85,35 +85,6 @@
     });
   }
 
-  /* --- Efek 2: count-up angka --- */
-  function runCount(el) {
-    var t = parseInt(el.getAttribute('data-target'), 10) || 0;
-    if (reduce || !window.requestAnimationFrame) { el.textContent = String(t); return; }
-    var dur = 1500, st = null;
-    function step(ts) {
-      if (st === null) st = ts;
-      var p = Math.min(1, (ts - st) / dur), e = 1 - Math.pow(1 - p, 3);
-      el.textContent = String(Math.round(t * e));
-      if (p < 1) requestAnimationFrame(step);
-    }
-    el.textContent = '0';
-    requestAnimationFrame(step);
-  }
-  function initCount() {
-    var els = document.querySelectorAll('.countup');
-    if (!els.length) return;
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (es) {
-        es.forEach(function (en) {
-          if (en.isIntersecting) { io.unobserve(en.target); runCount(en.target); }
-        });
-      }, { rootMargin: '0px 0px -8% 0px' });
-      els.forEach(function (e) { io.observe(e); });
-    } else {
-      els.forEach(runCount);
-    }
-  }
-
   function boot() { initWords(); initCount(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();
