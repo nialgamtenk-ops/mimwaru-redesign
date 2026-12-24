@@ -361,7 +361,14 @@ section{padding:6rem 0}
   padding:.3rem max(4vw, 50vw - 590px) 1.2rem;
 }
 .gal-grid::-webkit-scrollbar{display:none}
-.galeri.gal-pin{overflow:hidden}
+/* Saat pin aktif, seksi memenuhi tinggi viewport supaya tidak ada
+   area kosong di bawah kartu; konten dipusatkan vertikal. */
+.galeri.gal-pin{
+  overflow:hidden;
+  min-height:100vh;min-height:100svh;
+  display:flex;flex-direction:column;justify-content:center;
+}
+.galeri.gal-pin .gal-item{width:min(340px,74vw)}
 .galeri.gal-pin .gal-grid{
   overflow:visible;scroll-snap-type:none;
   width:max-content;margin:0;will-change:transform;
