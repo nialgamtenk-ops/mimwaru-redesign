@@ -27,6 +27,12 @@ COUNTUP = EFEK.get("count_up", False)
 STYLES = open(os.path.join(SRC, "styles.css"), encoding="utf-8").read()
 PAGECSS = open(os.path.join(SRC, "page.css"), encoding="utf-8").read()
 SCRIPTS = open(os.path.join(SRC, "scripts.html"), encoding="utf-8").read()
+import hashlib
+def _av(n):
+    with open(os.path.join(SRC, n), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:8]
+VCSS, VPCSS, VJS = _av("styles.css"), _av("page.css"), _av("animations.js")
+SCRIPTS = SCRIPTS.replace('src="animations.js"', 'src="animations.js?v=%s"' % VJS)
 
 SHELL_TOP = (open(os.path.join(SRC, "shell_top.html"), encoding="utf-8").read()
              .replace("{{ALAMAT_SINGKAT}}", K["alamat_singkat"])
@@ -113,8 +119,8 @@ def head(title, desc):
 <meta name="description" content="{desc}">
 {FONT}
 <link rel="icon" type="image/webp" href="images/logo.webp">
-<link rel="stylesheet" href="styles.css">
-<link rel="stylesheet" href="page.css">
+<link rel="stylesheet" href="styles.css?v={VCSS}">
+<link rel="stylesheet" href="page.css?v={VPCSS}">
 </head>
 <body>
 """
@@ -298,6 +304,10 @@ def build_index():
 <!-- ===== MADRASAH DALAM ANGKA ===== -->
 <div class="angka">
   <div class="container">
+    <div class="angka-head">
+      <span class="eyebrow">Data Singkat</span>
+      <h2>Madrasah dalam Angka</h2>
+    </div>
     <div class="angka-grid">
 {angka_items}    </div>
   </div>
