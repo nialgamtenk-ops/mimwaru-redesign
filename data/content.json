@@ -2,7 +2,7 @@
   "site": {
     "nama": "MI Muhammadiyah Waru",
     "tagline": "Madrasah Ibtidaiyah",
-    "deskripsi": "Website resmi MI Muhammadiyah Waru, Baki, Sukoharjo — membentuk generasi Qur'ani, cerdas, dan berakhlak mulia.",
+    "deskripsi": "Website resmi MI Muhammadiyah Waru, Baki, Sukoharjo, membentuk generasi Qur’ani, cerdas, dan berakhlak mulia.",
     "domain": "www.mimwaru.sch.id",
     "npsn": "30104429",
     "tahun": "2026"
@@ -11,11 +11,11 @@
     "alamat_singkat": "Jl. Waru-Gentan, Dusun III, Waru, Kec. Baki, Sukoharjo",
     "alamat_lengkap": "Jl. Waru-Gentan, Dusun III, Waru, Kec. Baki, Kabupaten Sukoharjo, Jawa Tengah 57556",
     "email": "info@mimwaru.sch.id",
-    "jam_kerja": "Senin–Jumat: 07.00–15.00 WIB"
+    "jam_kerja": "Senin s.d. Jumat: 07.00 s.d. 15.00 WIB"
   },
   "hero": {
     "badge": "Selamat Datang di Website Resmi Kami",
-    "judul": "Membentuk Generasi <em>Qur'ani</em>, Cerdas, dan Berakhlak Mulia",
+    "judul": "Membentuk Generasi <em>Qur’ani</em>, Cerdas, dan Berakhlak Mulia",
     "lead": "MI Muhammadiyah Waru menghadirkan pendidikan Islam berkualitas dengan Kurikulum Merdeka, pembiasaan ibadah, dan lingkungan belajar yang aman serta menyenangkan bagi putra-putri Anda.",
     "mini_kiri": "Pendidikan dasar Islam di Baki, Sukoharjo",
     "mini_kanan": "Tumbuh bersama sejak dini",
@@ -25,24 +25,24 @@
       "images/slider-2.webp",
       "images/slider-3.webp"
     ],
-    "chip1_judul": "Tahfidz Qur'an",
+    "chip1_judul": "Tahfidz Qur’an",
     "chip1_sub": "Program Unggulan",
     "chip2_judul": "Juara Umum",
     "chip2_sub": "Ceria Pandu Athfal 2026"
   },
   "nilai": [
     {
-      "index": "01 / LANDASAN",
+      "index": "01 / Landasan",
       "num": "Iman.",
       "desc": "Pembiasaan ibadah dan akhlak mulia."
     },
     {
-      "index": "02 / PEMBELAJARAN",
+      "index": "02 / Pembelajaran",
       "num": "Ilmu.",
       "desc": "Rasa ingin tahu yang terus tumbuh."
     },
     {
-      "index": "03 / KARAKTER",
+      "index": "03 / Karakter",
       "num": "Aksi.",
       "desc": "Belajar, berkarya, dan peduli sesama."
     }
@@ -51,7 +51,7 @@
     "foto": "images/kepala-sekolah.webp",
     "nama": "Hj. Khusnul",
     "jabatan": "Kepala Madrasah",
-    "quote": "\"Salam damai dan sejahtera bagi kita semua. Puji syukur kami panjatkan ke hadirat Allah SWT atas karunia dan berkah yang tiada putus telah dilimpahkan-Nya.\"",
+    "quote": "“Salam damai dan sejahtera bagi kita semua. Puji syukur kami panjatkan ke hadirat Allah SWT atas karunia dan berkah yang tiada putus telah dilimpahkan-Nya.“",
     "paragraf": [
       "Saya sebagai pimpinan sekolah menyambut baik dan gembira atas prakarsa segenap guru dan karyawan MI Muhammadiyah Waru dalam menyediakan website sekolah sebagai sarana informasi publik untuk meningkatkan pelayanan kepada masyarakat dalam bidang pendidikan, khususnya bagi keluarga besar MI Muhammadiyah Waru.",
       "Semoga dengan tersedianya website ini, masyarakat akan lebih mudah mengakses informasi dan mendapatkan pelayanan yang lebih cepat, mudah, valid, dan akuntabel. Selain itu, diharapkan website ini mampu meningkatkan kreativitas dan semangat berkarya bagi segenap guru dan karyawan MI Muhammadiyah Waru.",
@@ -64,7 +64,7 @@
     "head_kicker": "Visi & Misi",
     "head_judul": "Arah dan Tujuan Madrasah Kami",
     "head_teks": "Visi dan misi yang menjadi pedoman dalam setiap langkah pendidikan di MI Muhammadiyah Waru.",
-    "visi": "\"Menjadikan sekolah yang unggul dengan lulusan yang berprestasi, disiplin, berkarakter baik, inovatif, kreatif, dan siap berkarier.\"",
+    "visi": "“Menjadikan sekolah yang unggul dengan lulusan yang berprestasi, disiplin, berkarakter baik, inovatif, kreatif, dan siap berkarier.“",
     "misi": [
       "Mewujudkan lingkungan pendidikan yang Islami dan berakhlak mulia.",
       "Mewujudkan budaya disiplin sekolah.",
@@ -75,7 +75,7 @@
     ]
   },
   "profil": {
-    "intro": "MI Muhammadiyah Waru adalah madrasah ibtidaiyah Muhammadiyah yang berlokasi di Waru, Kecamatan Baki, Kabupaten Sukoharjo, Jawa Tengah — berkomitmen mencetak generasi Qur'ani, cerdas, dan berakhlak mulia.",
+    "intro": "MI Muhammadiyah Waru adalah madrasah ibtidaiyah Muhammadiyah yang berlokasi di Waru, Kecamatan Baki, Kabupaten Sukoharjo, Jawa Tengah, berkomitmen mencetak generasi Qur’ani, cerdas, dan berakhlak mulia.",
     "points": [
       {
         "icon": "cap",
@@ -139,8 +139,8 @@
     "items": [
       {
         "icon": "book",
-        "judul": "Tahfidz & Tadarus Al-Qur'an",
-        "desc": "Pembiasaan tadarus Al-Qur'an setiap hari Jumat dan program tahfidz bertahap untuk menanamkan cinta Al-Qur'an sejak dini."
+        "judul": "Tahfidz & Tadarus Al-Qur’an",
+        "desc": "Pembiasaan tadarus Al-Qur’an setiap hari Jumat dan program tahfidz bertahap untuk menanamkan cinta Al-Qur’an sejak dini."
       },
       {
         "icon": "cap",
@@ -155,7 +155,7 @@
       {
         "icon": "users",
         "judul": "Hizbul Wathan & Ekstrakurikuler",
-        "desc": "Kepanduan Hizbul Wathan, seni, olahraga, dan kegiatan kepemimpinan — terbukti meraih Juara Umum Ceria Pandu Athfal 2026."
+        "desc": "Kepanduan Hizbul Wathan, seni, olahraga, dan kegiatan kepemimpinan, terbukti meraih Juara Umum Ceria Pandu Athfal 2026."
       }
     ]
   },
@@ -169,7 +169,7 @@
       "dibaca": 78,
       "tag": "Prestasi",
       "gambar": "images/berita-cpa.webp",
-      "caption": "Ceria Pandu Athfal (CPA) 2026 — Lapangan Tepisari, Polokarto, Sukoharjo",
+      "caption": "Ceria Pandu Athfal (CPA) 2026, Lapangan Tepisari, Polokarto, Sukoharjo",
       "ringkasan": "Kwarcab Gerakan Kepanduan Hizbul Wathan Baki meraih Juara Umum Ceria Pandu Athfal 2026 setelah mengumpulkan poin tertinggi di Lapangan Tepisari, Polokarto, Sukoharjo.",
       "isi": "<p>Kwartir Cabang (Kwarcab) Gerakan Kepanduan Hizbul Wathan (HW) Baki berhasil meraih Juara Umum Ceria Pandu Athfal (CPA) 2026 setelah mengumpulkan poin tertinggi dalam berbagai cabang perlombaan di Lapangan Tepisari, Kecamatan Polokarto, Sukoharjo, Sabtu (29/8/2026).</p>\n<p>Prestasi tersebut menjadi hasil dari kerja keras, disiplin, dan kekompakan para pandu cilik Muhammadiyah. Kwarcab HW Baki bahkan mendominasi sejumlah cabang utama dalam kompetisi yang diikuti ratusan pandu Athfal dari berbagai Kwarcab di bawah Kwarda HW Sukoharjo.</p>\n<h3>Dominasi Kwarcab HW Baki</h3>\n<p>Sejak pagi, Lapangan Tepisari dipenuhi keceriaan dan semangat para peserta. Mereka mengikuti berbagai perlombaan yang menguji ketangkasan, kecerdasan, kreativitas, serta kemampuan bekerja sama dalam tim.</p>\n<p>Beberapa cabang yang diperlombakan antara lain K3 Tenda, pionering pembuatan dragbar, Lomba Keterampilan Baris-Berbaris (LKBB), Lomba Cerdas Cermat (LCC), dan hasta karya.</p>\n<p>Kwarcab HW Baki berhasil meraih Juara 1 LCC serta Juara 1 K3 Tenda untuk kuntum putra dan putri. Selain itu, Baki meraih Juara 3 dalam lomba pionering untuk kuntum putri.</p>\n<p>Akumulasi poin dari berbagai cabang tersebut mengantarkan Kwarcab HW Baki sebagai peraih poin tertinggi sekaligus memastikan piala Juara Umum Ceria Pandu Athfal 2026 dibawa pulang ke Baki.</p>\n<p>Ketua Kontingen Kwarcab HW Baki, Ramanda Fajar Efrilianto, menyebut capaian tersebut merupakan hasil kerja bersama. Menurutnya, prestasi itu tidak hanya lahir dari latihan peserta, tetapi juga dukungan para pembimbing, pelatih, dan masyarakat Muhammadiyah di Baki.</p>\n<blockquote>“Prestasi ini adalah buah dari latihan keras anak-anak, dukungan luar biasa dari para ramanda, bunda, pelatih, serta doa dari seluruh warga Muhammadiyah di Baki,” ujarnya.</blockquote>\n<p>Fajar berharap keberhasilan tersebut semakin memotivasi para pandu cilik untuk terus belajar dan berprestasi melalui Kepanduan Hizbul Wathan.</p>\n<h3>Latihan Dua Pekan Berbuah Prestasi</h3>\n<p>Sementara itu, Bunda Wulan, salah satu pembimbing utama kontingen, mengungkapkan bahwa peserta menjalani persiapan intensif selama dua minggu sebelum mengikuti perlombaan.</p>\n<blockquote>“Prestasi sebagai Juara Umum ini merupakan buah dari kerja keras, disiplin, dan latihan intensif anak-anak selama 2 minggu,” ujarnya.</blockquote>\n<p>Ia menilai para peserta mampu menunjukkan semangat juang dan kekompakan saat menghadapi persaingan di Lapangan Tepisari. Karena itu, capaian Juara Umum menjadi pengalaman penting bagi proses pembinaan mereka.</p>\n<p>Namun, perjalanan menuju podium tidak selalu berjalan mulus. Annaya dan Azwaja, pimpinan regu kontingen Baki, mengisahkan perjuangan mereka ketika mengikuti lomba K3 Tenda.</p>\n<h3>Sempat Tertinggal, Berpacu dengan Waktu</h3>\n<p>Menurut keduanya, peserta sempat menghadapi kendala karena perlengkapan lomba belum datang. Pada saat kontingen lain sudah mulai mendirikan gapura dan tenda, mereka justru baru dapat memulai pekerjaan.</p>\n<blockquote>“Kemarin waktu latihan sempat capek dan panas-panasan. Saat lomba K3 Tenda ada sedikit kendala, barang-barang kami belum juga datang,” kata Annaya dan Azwaja.</blockquote>\n<p>Situasi tersebut membuat mereka harus berpacu dengan waktu. Ketika waktu tersisa kurang dari satu jam, keduanya bersama anggota regu tetap bekerja dan mengandalkan kekompakan tim.</p>\n<p>Hasilnya, mereka berhasil menyelesaikan pendirian tenda dengan baik dan meraih Juara 1. Pengalaman tersebut sekaligus menjadi salah satu momen paling berkesan bagi para pandu cilik Kwarcab HW Baki.</p>\n<blockquote>“Senang dan bangga sekali rasanya bisa ikut mengharumkan nama Baki. Sempat tegang waktu pengumuman juara, tetapi Alhamdulillah piala utamanya bisa kami bawa pulang ke Baki,” ungkap mereka.</blockquote>\n<p>Selain berkompetisi, Annaya dan Azwaja juga menikmati kesempatan bertemu dengan pandu HW dari berbagai kecamatan. Bagi mereka, CPA 2026 menjadi pengalaman untuk belajar, menambah teman, dan membangun keberanian.</p>\n<h3>Bukan Sekadar Mengejar Piala</h3>\n<p>Ceria Pandu Athfal 2026 tidak hanya menjadi arena untuk mengejar prestasi. Kegiatan tersebut juga menjadi ruang silaturahmi sekaligus sarana menanamkan karakter disiplin, mandiri, kreatif, dan berakhlak mulia kepada generasi muda Muhammadiyah sejak dini.</p>\n<p>Keberhasilan Kwarcab HW Baki meraih Juara Umum Ceria Pandu Athfal 2026 diharapkan menjadi motivasi untuk terus meningkatkan kualitas pembinaan. Prestasi di Lapangan Tepisari pun menjadi pijakan bagi para pandu cilik Baki untuk terus belajar, bekerja sama, dan berani menghadapi tantangan.</p>"
     },
@@ -184,7 +184,7 @@
       "gambar": "",
       "caption": "",
       "ringkasan": "Pengertian, jenis, dampak, serta upaya pencegahan perundungan di lingkungan sekolah menurut Direktorat Sekolah Dasar Kemdikbud Ristek.",
-      "isi": "<p>Pemerintah dalam hal ini Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi (Kemdikbud Ristek) terus berupaya melakukan pencegahan bullying atau perundungan di sekolah. Hal tersebut dilakukan lantaran maraknya kasus bullying yang terjadi di lingkungan sekolah. Kasus tersebut tidak hanya melibatkan siswa, tapi juga guru, orang tua, pembina, hingga kepala sekolah.</p>\n<p>Oleh karena itu, pemerintah melalui Direktorat Sekolah Dasar (Ditpsd) Kemdikbud mengajak semua elemen masyarakat untuk mencegah sedini mungkin perundungan di sekolah. Berikut pengertian, jenis, dampak, dan berbagai upaya pencegahan bullying di lingkungan sekolah maupun masyarakat, yang dibagikan Direktorat Sekolah Dasar (Ditpsd) Kemdikbud Ristek.</p>\n<h3>Apa Itu Bullying (Perundungan)?</h3>\n<p>Perundungan atau bullying adalah perilaku tidak menyenangkan secara verbal, fisik, ataupun sosial — baik di dunia nyata maupun dunia maya — yang membuat seseorang merasa tidak nyaman dan tertekan, baik dilakukan oleh perorangan maupun kelompok.</p>\n<h3>Apa Saja yang Termasuk Jenis Bullying?</h3>\n<p>Pertama-tama, untuk mencegah tindakan ini terjadi di sekolah, ketahui dulu tindakan apa saja yang termasuk bullying, antara lain:</p>\n<ul>\n<li><strong>Fisik</strong> berupa memukul, menampar, mendorong, menggigit, menendang, mencubit, mencakar, hingga pelecahan seksual, dan lain-lain.</li>\n<li><strong>Non-fisik</strong> berupa mengancam, mempermalukan, merendahkan, mengganggu, memanggil dengan julukan atau kecacatan fisik, dan lain-lain.</li>\n<li><strong>Cyber</strong> merupakan perundungan melalui media elektronik.</li>\n<li><strong>Verbal.</strong></li>\n<li><strong>Non-verbal langsung.</strong></li>\n<li><strong>Non-verbal tidak langsung.</strong></li>\n</ul>\n<h3>Dampak Bullying Bagi Korban</h3>\n<p>Pemerintah dalam hal ini Kemdikbud Ristek serius dalam pencegahan bullying di dunia pendidikan, karena membawa dampak serius bagi para korbannya. Dampak serius yang dirasakan korban bullying seperti:</p>\n<ul>\n<li>Kesakitan fisik dan psikologis.</li>\n<li>Kepercayaan diri (<em>self-esteem</em>) yang merosot.</li>\n<li>Malu, trauma, merasa sendiri, serba salah.</li>\n<li>Takut ke sekolah.</li>\n</ul>\n<h3>Upaya Pencegahan oleh Satuan Pendidikan</h3>\n<ul>\n<li>Adanya layanan pengaduan kekerasan/media bagi murid untuk melaporkan bullying secara aman dan terjaga kerahasiaannya.</li>\n<li>Bekerja sama dan berkomunikasi aktif antara siswa, orang tua, dan guru.</li>\n<li>Kebijakan anti-bullying yang dibuat bersama dengan siswa.</li>\n<li>Memastikan sarana dan prasarana di satuan pendidikan tidak mendorong anak berperilaku bullying.</li>\n<li>Pendidik dan tenaga kependidikan memberi teladan dengan berperilaku positif dan tanpa kekerasan.</li>\n<li>Memberikan bantuan bagi siswa yang menjadi korban.</li>\n<li>Program anti-bullying di satuan pendidikan yang melibatkan siswa, guru, orang tua, alumni, dan masyarakat/lingkungan sekitar satuan pendidikan.</li>\n</ul>\n<p><strong>Stop bullying!</strong></p>\n<p class=\"src\">Dikutip dari beritamujizat.com — “Pemerintah Terus Berupaya Cegah Bullying di Sekolah, Begini Caranya”.</p>"
+      "isi": "<p>Pemerintah dalam hal ini Kementerian Pendidikan, Kebudayaan, Riset dan Teknologi (Kemdikbud Ristek) terus berupaya melakukan pencegahan bullying atau perundungan di sekolah. Hal tersebut dilakukan lantaran maraknya kasus bullying yang terjadi di lingkungan sekolah. Kasus tersebut tidak hanya melibatkan siswa, tapi juga guru, orang tua, pembina, hingga kepala sekolah.</p>\n<p>Oleh karena itu, pemerintah melalui Direktorat Sekolah Dasar (Ditpsd) Kemdikbud mengajak semua elemen masyarakat untuk mencegah sedini mungkin perundungan di sekolah. Berikut pengertian, jenis, dampak, dan berbagai upaya pencegahan bullying di lingkungan sekolah maupun masyarakat, yang dibagikan Direktorat Sekolah Dasar (Ditpsd) Kemdikbud Ristek.</p>\n<h3>Apa Itu Bullying (Perundungan)?</h3>\n<p>Perundungan atau bullying adalah perilaku tidak menyenangkan secara verbal, fisik, ataupun sosial, baik di dunia nyata maupun dunia maya, yang membuat seseorang merasa tidak nyaman dan tertekan, baik dilakukan oleh perorangan maupun kelompok.</p>\n<h3>Apa Saja yang Termasuk Jenis Bullying?</h3>\n<p>Pertama-tama, untuk mencegah tindakan ini terjadi di sekolah, ketahui dulu tindakan apa saja yang termasuk bullying, antara lain:</p>\n<ul>\n<li><strong>Fisik</strong> berupa memukul, menampar, mendorong, menggigit, menendang, mencubit, mencakar, hingga pelecahan seksual, dan lain-lain.</li>\n<li><strong>Non-fisik</strong> berupa mengancam, mempermalukan, merendahkan, mengganggu, memanggil dengan julukan atau kecacatan fisik, dan lain-lain.</li>\n<li><strong>Cyber</strong> merupakan perundungan melalui media elektronik.</li>\n<li><strong>Verbal.</strong></li>\n<li><strong>Non-verbal langsung.</strong></li>\n<li><strong>Non-verbal tidak langsung.</strong></li>\n</ul>\n<h3>Dampak Bullying Bagi Korban</h3>\n<p>Pemerintah dalam hal ini Kemdikbud Ristek serius dalam pencegahan bullying di dunia pendidikan, karena membawa dampak serius bagi para korbannya. Dampak serius yang dirasakan korban bullying seperti:</p>\n<ul>\n<li>Kesakitan fisik dan psikologis.</li>\n<li>Kepercayaan diri (<em>self-esteem</em>) yang merosot.</li>\n<li>Malu, trauma, merasa sendiri, serba salah.</li>\n<li>Takut ke sekolah.</li>\n</ul>\n<h3>Upaya Pencegahan oleh Satuan Pendidikan</h3>\n<ul>\n<li>Adanya layanan pengaduan kekerasan/media bagi murid untuk melaporkan bullying secara aman dan terjaga kerahasiaannya.</li>\n<li>Bekerja sama dan berkomunikasi aktif antara siswa, orang tua, dan guru.</li>\n<li>Kebijakan anti-bullying yang dibuat bersama dengan siswa.</li>\n<li>Memastikan sarana dan prasarana di satuan pendidikan tidak mendorong anak berperilaku bullying.</li>\n<li>Pendidik dan tenaga kependidikan memberi teladan dengan berperilaku positif dan tanpa kekerasan.</li>\n<li>Memberikan bantuan bagi siswa yang menjadi korban.</li>\n<li>Program anti-bullying di satuan pendidikan yang melibatkan siswa, guru, orang tua, alumni, dan masyarakat/lingkungan sekitar satuan pendidikan.</li>\n</ul>\n<p><strong>Stop bullying!</strong></p>\n<p class=\"src\">Dikutip dari beritamujizat.com, “Pemerintah Terus Berupaya Cegah Bullying di Sekolah, Begini Caranya”.</p>"
     },
     {
       "slug": "berita-ekstrakulikuler-penting.html",
@@ -239,12 +239,12 @@
       ]
     },
     {
-      "judul": "Pembiasaan Tadarus Al-Qur'an Setiap Hari Jumat",
+      "judul": "Pembiasaan Tadarus Al-Qur’an Setiap Hari Jumat",
       "kategori": "Keagamaan",
       "foto": [
         {
           "src": "images/galeri-tadarus.jpg",
-          "caption": "Pembiasaan tadarus Al-Qur'an setiap hari Jumat"
+          "caption": "Pembiasaan tadarus Al-Qur’an setiap hari Jumat"
         }
       ]
     },
@@ -552,13 +552,13 @@
   },
   "struktur": {
     "foto": "images/struktur-organisasi.png",
-    "caption": "Bagan struktur organisasi MI Muhammadiyah Waru — dipublikasikan 03 Mei 2023, dibaca 135 kali di website sumber."
+    "caption": "Bagan struktur organisasi MI Muhammadiyah Waru, dipublikasikan 03 Mei 2023, dibaca 135 kali di website sumber."
   },
   "ppdb": {
     "kicker": "Langkah berikutnya",
     "judul": "Mari mulai perjalanan belajar bersama.",
     "teks": "Tertarik mengenal MI Muhammadiyah Waru lebih dekat? Hubungi madrasah untuk informasi penerimaan peserta didik baru, jadwal kunjungan, dan proses pendaftaran terbaru.",
-    "side_label": "HUBUNGI KAMI",
+    "side_label": "Hubungi kami",
     "side_big": "Punya pertanyaan?",
     "side_teks": "Kami siap membantu Anda mengenal madrasah kami."
   },

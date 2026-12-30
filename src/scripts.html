@@ -2,6 +2,7 @@
 <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script defer src="animations.js"></script>
 <script>
+document.documentElement.classList.add('js');
 // Jam & tanggal live (Bahasa Indonesia)
 function updateClock(){
   const now = new Date();
@@ -49,6 +50,7 @@ const tickerInner = document.getElementById('tickerInner');
 tickerInner.innerHTML += tickerInner.innerHTML;
 
 // Carousel foto hero
+document.documentElement.classList.add('js-car');
 const slides = document.querySelectorAll('#carousel img');
 const dotsWrap = document.getElementById('carouselDots');
 let current = 0, timer;

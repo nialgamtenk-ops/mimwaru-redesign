@@ -132,6 +132,7 @@ def page(slug, title, desc, body, sub=True, extra=""):
             body = body.replace("<h1>", "<h1" + DW + ">")
     top, foot = (SUB_TOP, SUB_FOOT) if sub else (SHELL_TOP, SHELL_FOOT)
     html = head(title, desc) + top + "\n" + body + "\n" + foot + "\n" + SCRIPTS + extra + "\n</body>\n</html>\n"
+    html = html.replace("<svg ", '<svg aria-hidden="true" ')  # ikon dekoratif (gate 33)
     out = os.path.join(DIST, slug)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     open(out, "w", encoding="utf-8").write(html)
@@ -148,7 +149,6 @@ def pagehead(kicker, h1, intro, crumbs):
     return f"""<section class="page-head">
   <div class="container">
     {''.join(c)}
-    <div class="kicker">{kicker}</div>
     <h1>{h1}</h1>
     <p>{intro}</p>
   </div>
@@ -164,8 +164,7 @@ PAGE_FOOT = """  </div>
 """
 HOME = ("Beranda", "index.html")
 
-GRADS = ["linear-gradient(140deg,#d9a441,#b07d1e)", "linear-gradient(140deg,#10b981,#047857)",
-         "linear-gradient(140deg,#065f46,#052e22)", "linear-gradient(140deg,#047857,#064e3b)"]
+GRADS = ["gpad-1", "gpad-2", "gpad-3", "gpad-4"]
 THUMB_IC = ["shield", "clock", "book", "cap"]
 
 
@@ -218,7 +217,7 @@ def build_index():
     for i, b in enumerate(C["berita"][:4]):
         thumb = (f'          <img src="{b["gambar"]}" alt="{esc(b["judul"])}">'
                  if b["gambar"] else
-                 f'          <div class="thumb-icon" style="background:{GRADS[i % 4]}">'
+                 f'          <div class="thumb-icon {GRADS[i % 4]}">'
                  f'<svg viewBox="0 0 24 24" fill="none" stroke="#fef3c7" stroke-width="1.6">{IC[THUMB_IC[i % 4]]}</svg></div>')
         news.append(f"""      <article class="news-card reveal">
         <div class="news-thumb">
@@ -247,14 +246,13 @@ def build_index():
 <section class="hero pattern" id="beranda">
   <div class="container">
     <div>
-      <span class="hero-badge"><span class="dot"></span> {hero["badge"]}</span>
       <h1>{hero["judul"]}</h1>
       <p class="lead">{hero["lead"]}</p>
       <div class="hero-cta">
         <a href="#ppdb" class="btn btn-gold">Info Pendaftaran
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         </a>
-        <a href="#program" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,.5)">Jelajahi Program</a>
+        <a href="#program" class="hero-link">Jelajahi Program</a>
       </div>
       <div class="hero-mini">
         <span class="hero-mini-line"></span>
@@ -273,7 +271,7 @@ def build_index():
         <span>{hero["chip1_judul"]}<small>{hero["chip1_sub"]}</small></span>
       </div>
       <div class="float-chip chip-2">
-        <span class="ic" style="background:#fef3c7;color:var(--gold)">
+        <span class="ic chip-sand">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
         </span>
         <span>{hero["chip2_judul"]}<small>{hero["chip2_sub"]}</small></span>
@@ -296,7 +294,7 @@ def build_index():
     <div class="sambutan-grid">
       <div class="sambutan-photo reveal">
         <div class="frame">
-          <img src="{sm["foto"]}" alt="{sm["nama"]} — {sm["jabatan"]} {SITE["nama"]}">
+          <img src="{sm["foto"]}" alt="{sm["nama"]}: {sm["jabatan"]} {SITE["nama"]}">
         </div>
         <div class="sambutan-name">
           <b>{sm["nama"]}</b>
@@ -304,7 +302,7 @@ def build_index():
         </div>
       </div>
       <div class="sambutan-text reveal">
-        <span class="kicker">Sambutan Kepala Madrasah</span>
+        <h2 class="sec-h2">Sambutan Kepala Madrasah</h2>
         <blockquote>{sm["quote"]}</blockquote>
 {paras}        <div class="sambutan-sign">
           <span class="sig">{sm["ttd_nama"]}</span>
@@ -319,17 +317,17 @@ def build_index():
 <section class="visi-misi pattern-dark" id="visi-misi">
   <div class="container">
     <div class="sec-head center reveal">
-      <span class="kicker">{vm["head_kicker"]}</span>
-      <h2>{vm["head_judul"]}</h2>
+      <h2>{vm["head_kicker"]}</h2>
+      <p class="sec-lead">{vm["head_judul"]}</p>
       <p>{vm["head_teks"]}</p>
     </div>
     <div class="vm-grid">
       <div class="visi-card reveal">
-        <span class="kicker">Visi</span>
+        <h3>Visi</h3>
         <p>{vm["visi"]}</p>
       </div>
       <div class="misi-card reveal">
-        <span class="kicker">Misi</span>
+        <h3>Misi</h3>
         <ol>
 {misi}        </ol>
       </div>
@@ -342,9 +340,9 @@ def build_index():
   <div class="container">
     <div class="profil-grid">
       <div class="reveal">
-        <span class="kicker">Profil Singkat</span>
-        <h2 class="serif" style="font-size:clamp(1.9rem,3.6vw,2.7rem);color:var(--green-900);line-height:1.2;margin-bottom:.9rem">Identitas Satuan Pendidikan</h2>
-        <p style="color:var(--muted)">{pf["intro"]}</p>
+        <h2 class="sec-h2">Profil Singkat</h2>
+        <p class="sec-lead">Identitas Satuan Pendidikan</p>
+        <p class="sec-sub">{pf["intro"]}</p>
         <ul class="profil-points">
 {points}        </ul>
       </div>
@@ -360,8 +358,8 @@ def build_index():
 <section class="program pattern-dark{' fx-stack' if STACK else ''}" id="program">
   <div class="container">
     <div class="sec-head center reveal">
-      <span class="kicker">{pg["head_kicker"]}</span>
-      <h2>{pg["head_judul"]}</h2>
+      <h2>{pg["head_kicker"]}</h2>
+      <p class="sec-lead">{pg["head_judul"]}</p>
       <p>{pg["head_teks"]}</p>
     </div>
     <div class="prog-grid">
@@ -373,7 +371,6 @@ def build_index():
 <section id="berita">
   <div class="container">
     <div class="sec-head reveal">
-      <span class="kicker">News Update</span>
       <h2>Kabar Terbaru dari Madrasah</h2>
       <p>Berita, kegiatan, dan informasi terkini seputar {SITE["nama"]}.</p>
     </div>
@@ -387,7 +384,7 @@ def build_index():
 <section class="galeri pattern" id="galeri">
   <div class="container">
     <div class="sec-head reveal">
-      <span class="kicker">Galeri Kegiatan</span>
+      <h2 class="sec-h2">Galeri Kegiatan</h2>
     </div>
     <div class="gal-grid">
 {chr(10).join(gal)}
@@ -400,8 +397,8 @@ def build_index():
   <div class="container">
     <div class="ppdb-box reveal">
       <div>
-        <span class="kicker">{pp["kicker"]}</span>
-        <h2>{pp["judul"]}</h2>
+        <h2>{pp["kicker"]}</h2>
+        <p class="sec-lead">{pp["judul"]}</p>
         <p>{pp["teks"]}</p>
       </div>
       <div class="ppdb-side">
@@ -414,7 +411,7 @@ def build_index():
   </div>
 </section>
 """
-    page("index.html", f'{SITE["nama"]} — Madrasah Ibtidaiyah Unggulan',
+    page("index.html", f'{SITE["nama"]}: Madrasah Ibtidaiyah Unggulan',
          SITE["deskripsi"], body, sub=False)
 
 
@@ -424,8 +421,7 @@ def build_berita():
     for b in C["berita"]:
         thumb = (f'      <img src="{b["gambar"]}" alt="{esc(b["judul"])}" loading="lazy">'
                  if b["gambar"] else
-                 f'      <div style="aspect-ratio:4/3;background:linear-gradient(135deg,#064e3b,#047857);'
-                 f'display:grid;place-items:center;color:rgba(255,255,255,.85)">{icon("news")}</div>')
+                 f'      <div class="media-pad gpad-5">{icon("news")}</div>')
         cards.append(f"""    <a class="media-card" href="{b["slug"]}">
 {thumb}
       <div class="m-body">
@@ -443,7 +439,7 @@ def build_berita():
 {chr(10).join(cards)}
     </div>
 """ + PAGE_FOOT
-    page("berita.html", f"Berita — {SITE['nama']}", f"Daftar berita {SITE['nama']}.", body)
+    page("berita.html", f"Berita: {SITE['nama']}", f"Daftar berita {SITE['nama']}.", body)
 
 
 def build_artikel():
@@ -475,7 +471,7 @@ def build_artikel():
     </article>
 {pager}
 """ + PAGE_FOOT
-        page(b["slug"], f'{b["judul"]} — {SITE["nama"]}', esc(b["ringkasan"])[:155], body)
+        page(b["slug"], f'{b["judul"]}: {SITE["nama"]}', esc(b["ringkasan"])[:155], body)
 
 
 # =============================================================== ORANG
@@ -499,7 +495,7 @@ def build_guru():
 {cards.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("guru.html", f"Guru — {SITE['nama']}", f"Daftar guru {SITE['nama']}.", body)
+    page("guru.html", f"Guru: {SITE['nama']}", f"Daftar guru {SITE['nama']}.", body)
 
 
 def build_staf():
@@ -520,7 +516,7 @@ def build_staf():
 {cards.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("staf.html", f"Staf — {SITE['nama']}", f"Daftar staf {SITE['nama']}.", body)
+    page("staf.html", f"Staf: {SITE['nama']}", f"Daftar staf {SITE['nama']}.", body)
 
 
 def build_siswa():
@@ -540,7 +536,7 @@ def build_siswa():
       </table>
     </div>
 """ + PAGE_FOOT
-    page("siswa.html", f"Siswa — {SITE['nama']}", f"Data siswa {SITE['nama']}.", body)
+    page("siswa.html", f"Siswa: {SITE['nama']}", f"Data siswa {SITE['nama']}.", body)
 
 
 def build_kelas():
@@ -560,7 +556,7 @@ def build_kelas():
       </table>
     </div>
 """ + PAGE_FOOT
-    page("kelas.html", f"Kelas — {SITE['nama']}", f"Daftar kelas {SITE['nama']}.", body)
+    page("kelas.html", f"Kelas: {SITE['nama']}", f"Daftar kelas {SITE['nama']}.", body)
 
 
 def build_alumni():
@@ -572,7 +568,7 @@ def build_alumni():
     </div>
     <div class="empty"><h3>{a["judul_kosong"]}</h3><p>{a["pesan"]}</p></div>
 """ + PAGE_FOOT
-    page("alumni.html", f"Alumni — {SITE['nama']}", f"Data alumni {SITE['nama']}.", body)
+    page("alumni.html", f"Alumni: {SITE['nama']}", f"Data alumni {SITE['nama']}.", body)
 
 
 def build_data():
@@ -595,7 +591,7 @@ def build_data():
 {cards.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("data.html", f"Data — {SITE['nama']}", f"Pusat data {SITE['nama']}.", body)
+    page("data.html", f"Data: {SITE['nama']}", f"Pusat data {SITE['nama']}.", body)
 
 
 # =============================================================== PROFIL LAIN
@@ -609,7 +605,7 @@ def build_struktur():
       <figcaption>{s["caption"]}</figcaption>
     </figure>
 """ + PAGE_FOOT
-    page("struktur-organisasi.html", f"Struktur Organisasi — {SITE['nama']}",
+    page("struktur-organisasi.html", f"Struktur Organisasi: {SITE['nama']}",
          f"Bagan struktur organisasi {SITE['nama']}.", body)
 
 
@@ -633,7 +629,7 @@ def build_sarpras():
 {items.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("sarana-prasarana.html", f"Sarana Prasarana — {SITE['nama']}",
+    page("sarana-prasarana.html", f"Sarana Prasarana: {SITE['nama']}",
          f"Daftar sarana dan prasarana {SITE['nama']}.", body)
 
 
@@ -666,7 +662,7 @@ def build_kalender():
 {chr(10).join(months)}
     </div>
 """ + PAGE_FOOT
-    page("kalender-akademik.html", f"Kalender Akademik — {SITE['nama']}",
+    page("kalender-akademik.html", f"Kalender Akademik: {SITE['nama']}",
          f"Kalender akademik {tahun} {SITE['nama']}.", body)
 
 
@@ -685,7 +681,7 @@ def build_link():
 {cards.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("link-akademik.html", f"Link Akademik — {SITE['nama']}",
+    page("link-akademik.html", f"Link Akademik: {SITE['nama']}",
          f"Tautan layanan akademik {SITE['nama']}.", body)
 
 
@@ -694,7 +690,7 @@ def build_mading():
     cards = "".join(f"""    <a class="media-card" href="{m["foto"]}" target="_blank" rel="noopener">
       <img src="{m["foto"]}" alt="{esc(m["judul"])}" loading="lazy">
       <div class="m-body">
-        <h3>{m["kat"]} — {esc(m["judul"])}</h3>
+        <h3>{m["kat"]}: {esc(m["judul"])}</h3>
         <div class="m-sub">1 mading · Penulis: {esc(m["penulis"])}</div>
       </div>
     </a>
@@ -709,14 +705,14 @@ def build_mading():
 {cards.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("mading.html", f"Mading — {SITE['nama']}", f"Mading {SITE['nama']}.", body)
+    page("mading.html", f"Mading: {SITE['nama']}", f"Mading {SITE['nama']}.", body)
 
 
 def build_galeri_foto():
     cards, idx = [], 0
     for a in C["galeri"]:
         for f in a["foto"]:
-            cards.append(f"""    <a class="media-card" href="{f["src"]}" data-cap="{esc(a["judul"])} — {esc(f["caption"])}">
+            cards.append(f"""    <a class="media-card" href="{f["src"]}" data-cap="{esc(a["judul"])}: {esc(f["caption"])}">
       <img src="{f["src"]}" alt="{esc(f["caption"])}" loading="lazy">
       <div class="m-body"><h3>{esc(f["caption"])}</h3><div class="m-sub">{esc(a["judul"])}</div></div>
     </a>""")
@@ -753,7 +749,7 @@ def build_galeri_foto():
       <div class="lb-cap" id="lbCap"></div>
     </div>
 """ + PAGE_FOOT
-    page("galeri-foto.html", f"Galeri Foto — {SITE['nama']}",
+    page("galeri-foto.html", f"Galeri Foto: {SITE['nama']}",
          f"Galeri foto kegiatan {SITE['nama']}.", body, extra=lb_js)
 
 
@@ -776,7 +772,7 @@ def build_galeri_video():
 {cards.rstrip()}
     </div>
 """ + PAGE_FOOT
-    page("galeri-video.html", f"Galeri Video — {SITE['nama']}",
+    page("galeri-video.html", f"Galeri Video: {SITE['nama']}",
          f"Video kegiatan {SITE['nama']}.", body)
 
 

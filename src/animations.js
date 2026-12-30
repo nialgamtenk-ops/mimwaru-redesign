@@ -4,6 +4,7 @@
   function init() {
     if (!window.gsap || !window.ScrollTrigger || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     gsap.registerPlugin(ScrollTrigger);
+    document.documentElement.classList.add('js-anim');
 
     // Intro: hirarki judul dahulu, kemudian foto dan detail.
     const intro = gsap.timeline({ defaults: { ease: 'power3.out' } });
