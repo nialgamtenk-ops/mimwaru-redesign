@@ -18,12 +18,14 @@
   --cream:#fbf8f1;
   --ink:#14261f;
   --muted:#5b6f66;
-  --white:#ffffff;
+  --white:#fbfcfa;
   --radius:20px;
   --shadow:0 20px 45px -18px rgba(5,46,34,.25);
   --shadow-sm:0 8px 24px -10px rgba(5,46,34,.18);
-
-  --white:#fbfcfa; --warm:#fbf8f1; --gold-deep:#7a5a14; --sand:#fdf6e6; --sand-chip:#fef3c7;
+  --warm:#fbf8f1;
+  --gold-deep:#7a5a14;
+  --sand:#fdf6e6;
+  --sand-chip:#fef3c7;
   --tk-rgba2171646522:rgba(217,164,65,.22);
   --tk-c8ded5:#c8ded5;
   --tk-8fb3a5:#8fb3a5;
@@ -43,7 +45,7 @@
   --tk-8a6414:#8a6414;
   --tk-rgba3332694:rgba(3,33,26,.94);
   --tk-rgba0005:rgba(0,0,0,.5);
-  --tk-cfe3da:#cfe3da;}
+  --tk-cfe3da:#cfe3da;
   --tk-cfe8dc:#cfe8dc;
   --tk-rgba6785908:rgba(6,78,59,.08);
   --tk-rgba5463425:rgba(5,46,34,.25);
@@ -126,7 +128,7 @@
   --font-display:'Manrope',sans-serif;
   --font-serif:Georgia,'Times New Roman',serif;
   --font-body:'DM Sans','Segoe UI',system-ui,sans-serif;
-*{margin:0;padding:0;box-sizing:border-box}
+}
 html{scroll-behavior:smooth}
 body{
   font-family:var(--font-body);
@@ -244,7 +246,7 @@ a{text-decoration:none;color:inherit}
   background:radial-gradient(600px 320px at 85% 15%,var(--tk-rgba2421937822),transparent 65%),
              radial-gradient(500px 300px at 10% 90%,var(--tk-rgba1618512925),transparent 60%);
 }
-.hero .container{position:relative;display:grid;grid-template-columns:minmax(0,1minmax(0,.05fr)) minmax(0,.minmax(0,95fr));gap:3.5rem;align-items:center}
+.hero .container{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:3.5rem;align-items:center}
 .hero-badge .dot{width:8px;height:8px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 0 4px var(--tk-rgba2421937825)}
 .hero h1{
   font-family:var(--font-serif);
@@ -318,7 +320,7 @@ section{padding:6rem 0}
 .sec-head p{color:var(--muted);font-size:1.05rem}
 
 /* ============ SAMBUTAN ============ */
-.sambutan-grid{display:grid;grid-template-columns:minmax(0,.minmax(0,85fr)) minmax(0,1minmax(0,.15fr));gap:4rem;align-items:center}
+.sambutan-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:4rem;align-items:center}
 .sambutan-photo{position:relative}
 .sambutan-photo .frame{
   border-radius:28px;overflow:hidden;box-shadow:var(--shadow);
@@ -553,7 +555,7 @@ footer h4{color:var(--white);font-size:1rem;margin-bottom:1.1rem;letter-spacing:
   .hero-mini{gap:1.4rem}
 }
 /* ============ MINIMAL EDITORIAL REDESIGN ============ */
-:root{--green-950:var(--tk-122e29);--green-900:var(--tk-183e34);--green-800:var(--tk-235347);--green-700:var(--tk-37695a);--green-600:var(--tk-477c69);--green-500:var(--tk-6f9982);--green-100:var(--tk-e5eee8);--green-50:var(--tk-f0f5ee);--gold:var(--tk-bc8850);--gold-light:var(--tk-d8ad76);--cream:var(--warm-2);--ink:var(--tk-202d27);--muted:var(--tk-66746a);--radius:10px;--shadow:0 18px 48px var(--tk-rgba27574309);--shadow-sm:0 7px 24px var(--tk-rgba27574307)}
+:root{--shadow-sm:0 7px 24px var(--tk-rgba27574307)}
 html{scroll-padding-top:88px}
 body{font-family:var(--font-body);background:var(--cream);line-height:1.65}
 .serif,.hero h1,.sec-head h2,.sambutan-text blockquote,.visi-card p,.ppdb-box h2,.ppdb-side .big{font-family:var(--font-display)}
@@ -675,7 +677,7 @@ section{padding:clamp(5rem,8vw,8rem) 0}
 .gal-item .count{border-radius:3px}
 .gal-item .overlay span{color:var(--tk-e5c295)}
 .ppdb{background:var(--cream);padding:6rem 0}
-.ppdb-box{border-radius:4px;background:var(--tk-dfebe1);box-shadow:none;padding:clamp(2.3rem,5vw,5rem);grid-template-columns:minmax(0,1minmax(0,.25fr)) minmax(0,.minmax(0,75fr));gap:3rem}
+.ppdb-box{border-radius:4px;background:var(--tk-dfebe1);box-shadow:none;padding:clamp(2.3rem,5vw,5rem);grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:3rem}
 .ppdb-box h2{font-size:clamp(2.1rem,3.3vw,3.8rem);font-weight:800;letter-spacing:-.065em;max-width:550px}
 .ppdb-box p{color:var(--tk-4f6858);font-weight:400;font-size:.95rem;line-height:1.8}
 .ppdb-side{background:var(--tk-f8faf5);border-radius:4px;padding:2.3rem;text-align:left;box-shadow:0 10px 24px var(--tk-rgba28714305)}
