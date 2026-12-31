@@ -104,8 +104,7 @@ SUB_TOP, SUB_FOOT = sub_shell(SHELL_TOP, SHELL_FOOT)
 
 FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-        '<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&'
-        'family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">')
+        '<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet">')
 
 
 def head(title, desc):
@@ -255,8 +254,9 @@ def build_index():
         <a href="#program" class="hero-link">Jelajahi Program</a>
       </div>
       <div class="hero-mini">
-        <span class="hero-mini-line"></span>
-        <span>{hero["mini_kiri"]} <span class="mini-separator">·</span> {hero["mini_kanan"]}</span>
+        <span class="hero-mini-line">{hero["mini_kiri"]}</span>
+        <span class="mini-separator"></span>
+        <span class="hero-mini-line">{hero["mini_kanan"]}</span>
       </div>
     </div>
     <div class="hero-art">
@@ -265,7 +265,7 @@ def build_index():
         <div class="carousel-dots" id="carouselDots"></div>
       </div>
       <div class="float-chip chip-1">
-        <span class="ic" style="background:var(--green-100);color:var(--green-700)">
+        <span class="ic chip-tint">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">{IC["book"]}</svg>
         </span>
         <span>{hero["chip1_judul"]}<small>{hero["chip1_sub"]}</small></span>
@@ -426,7 +426,7 @@ def build_berita():
 {thumb}
       <div class="m-body">
         <h3>{esc(b["judul"])}</h3>
-        <div class="m-sub">{b["tanggal"]} · {b["penulis"]} · Dibaca {b["dibaca"]} kali</div>
+        <div class="m-sub"><span>{b["tanggal"]} · {b["penulis"]}</span><span class="m-reads">Dibaca {b["dibaca"]} kali</span></div>
       </div>
     </a>""")
     body = pagehead("Informasi Madrasah", "Berita",
@@ -453,9 +453,9 @@ def build_artikel():
         prev = C["berita"][i - 1] if i > 0 else None
         nxt = C["berita"][i + 1] if i < n - 1 else None
         pager = '    <nav class="pager">\n'
-        pager += (f'      <a class="prev" href="{prev["slug"]}">&larr; {esc(prev["judul"])}</a>\n'
+        pager += (f'      <a class="prev" href="{prev["slug"]}">{esc(prev["judul"])}</a>\n'
                   if prev else "      <span></span>\n")
-        pager += (f'      <a class="next" href="{nxt["slug"]}">{esc(nxt["judul"])} &rarr;</a>\n' if nxt else "")
+        pager += (f'      <a class="next" href="{nxt["slug"]}">{esc(nxt["judul"])}</a>\n' if nxt else "")
         pager += "    </nav>"
         body = pagehead("Berita", esc(b["judul"]), esc(b["ringkasan"]),
                         [HOME, ("Berita", "berita.html"), (esc(b["judul"])[:42], None)]) + f"""    <a class="back-link" href="berita.html">{icon("back", "2.2")} Kembali ke daftar berita</a>
@@ -480,7 +480,7 @@ def build_guru():
       <img src="{g["foto"]}" alt="{esc(g["nama"])}" loading="lazy">
       <div class="p-body">
         <h3>{esc(g["nama"])}</h3>
-        <div class="p-role">Mapel: {g["mapel"]}</div>
+        {f'<div class="p-role">Mapel: {g["mapel"]}</div>' if g.get("mapel") and g["mapel"] not in ("—","-","–") else ""}
         {f'<span class="p-tag">{g["tag"]}</span>' if g.get("tag") else ""}
       </div>
     </div>
@@ -503,7 +503,7 @@ def build_staf():
       <img src="{s["foto"]}" alt="{esc(s["nama"])}" loading="lazy">
       <div class="p-body">
         <h3>{esc(s["nama"])}</h3>
-        <div class="p-role">NIP: {s["nip"]}</div>
+        {f'<div class="p-role">NIP: {s["nip"]}</div>' if s.get("nip") and s["nip"] not in ("—","-","–") else ""}
       </div>
     </div>
 """ for s in C["staf"])
@@ -579,7 +579,7 @@ def build_data():
              ("alumni.html", "Alumni", "data lulusan", "users")]
     cards = "".join(f"""    <a class="link-item" href="{h}">
       <span class="li-ic">{icon(ic, "2")}</span>
-      <span><b>{t}</b><br><span style="font-weight:500;color:var(--muted);font-size:.8rem">{s}</span></span>
+      <span><b>{t}</b><br><span style="font-weight:500;color:var(--ink-3);font-size:.8rem">{s}</span></span>
     </a>
 """ for h, t, s, ic in items)
     body = pagehead("Data Madrasah", "Data", "Rekap guru, staf, siswa, kelas, dan alumni madrasah.",
@@ -745,7 +745,7 @@ def build_galeri_foto():
     </div>
     <div class="lb" id="lb" role="dialog" aria-label="Pratinjau foto">
       <button class="lb-close" id="lbClose" aria-label="Tutup">&times;</button>
-      <img id="lbImg" src="" alt="">
+      <img id="lbImg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
       <div class="lb-cap" id="lbCap"></div>
     </div>
 """ + PAGE_FOOT
