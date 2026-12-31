@@ -505,8 +505,10 @@ footer h4{color:var(--white);font-size:1rem;margin-bottom:1.1rem;letter-spacing:
 .foot-bottom b{color:var(--gold-light)}
 
 /* ============ REVEAL ANIMATION ============ */
-.js-anim .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.js-anim .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
 .js-anim .reveal.visible{opacity:1;transform:none}
+.js-anim [data-words] .w>i{opacity:0;transform:translateY(115%);transform-origin:50% 0%;transition:transform .85s cubic-bezier(.16,1,.3,1),opacity .55s ease}
+.js-anim [data-words].words-in .w>i{opacity:1;transform:none}
 
 /* ============ RESPONSIVE ============ */
 @media(max-width:1024px){
