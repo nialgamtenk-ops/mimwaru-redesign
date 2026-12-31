@@ -744,7 +744,7 @@ footer h3{font-size:.86rem;font-weight:700}
   .ppdb-side{padding:1.5rem}
   .foot-grid{grid-template-columns:minmax(0,1fr);gap:2.4rem}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-inner{animation:none}.carousel img{transition:none}.reveal{transition:none}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!impo
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker-inner{animation:none}.carousel img{transition:none}.js-anim .reveal{transition:none}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 /* ============ EFEK 1: WORD REVEAL (judul) ============ */
 [data-words] .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.1em;margin-bottom:-.1em}
